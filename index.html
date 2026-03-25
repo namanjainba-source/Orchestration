@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15-Day AI Mastery — 30hr Course</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0E11;--s:#141920;--s2:#1B2230;--b:#252D3A;--t:#E8ECF1;--tm:#8899AA;--ac:#4ECDC4;--acd:rgba(78,205,196,.12);--or:#FF6B35;--ord:rgba(255,107,53,.12);--pr:#A78BFA;--prd:rgba(167,139,250,.12);--bl:#60A5FA;--bld:rgba(96,165,250,.12);--gr:#34D399;--grd:rgba(52,211,153,.12);--yl:#FBBF24;--yld:rgba(251,191,36,.12);--rd:#F87171;--rdd:rgba(248,113,113,.12);--pk:#F472B6;--pkd:rgba(244,114,182,.12)}
+body.light{--bg:#FAFAF8;--s:#F5F5F0;--s2:#EDECE6;--b:#E8E5DD;--t:#2D3748;--tm:#64748B;--ac:#3DBDB5;--acd:rgba(61,189,181,.12);--or:#E65100;--ord:rgba(230,81,0,.12);--pr:#6B46C1;--prd:rgba(107,70,193,.12);--bl:#2B6CB0;--bld:rgba(43,108,176,.12);--gr:#276749;--grd:rgba(39,103,73,.12);--yl:#975A16;--yld:rgba(151,90,22,.12);--rd:#C53030;--rdd:rgba(197,48,48,.12);--pk:#B83280;--pkd:rgba(184,50,128,.12)}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--t);line-height:1.7;font-size:15px;transition:background 0.3s, color 0.3s, border-color 0.3s}.ctr{max-width:1100px;margin:0 auto;padding:0 24px}
+.prog{position:fixed;top:0;left:0;height:3px;background:var(--ac);z-index:999;transition:width .1s}
+/* LANG & THEME */
+.top-bar{display:flex;justify-content:center;align-items:center;gap:12px;margin:20px auto;width:fit-content}
+.lang-bar, .theme-bar{display:flex;gap:4px;background:var(--s);border:1px solid var(--b);border-radius:10px;padding:4px}
+.lbtn, .tbtn{padding:8px 22px;border-radius:8px;border:none;cursor:pointer;font-family:inherit;font-size:13px;font-weight:600;background:transparent;color:var(--tm);transition:all .2s}.lbtn.on, .tbtn.on{background:var(--ac);color:var(--bg)}
+.hi{display:none}body.hin .en{display:none}body.hin .hi{display:block}
+/* HERO */
+.hero{padding:70px 0 50px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(78,205,196,.07) 0%,transparent 70%);pointer-events:none}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--acd);border:1px solid rgba(78,205,196,.2);padding:6px 16px;border-radius:100px;font-size:11px;color:var(--ac);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:20px}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(30px,4.5vw,50px);line-height:1.15;margin-bottom:14px;background:linear-gradient(135deg,var(--t) 0%,var(--ac) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero>p{color:var(--tm);font-size:15px;max-width:700px;margin:0 auto 28px}
+.srow{display:flex;justify-content:center;gap:28px;flex-wrap:wrap}.sn{font-family:'DM Serif Display',serif;font-size:26px;color:var(--ac)}.sl{font-size:10px;color:var(--tm);text-transform:uppercase;letter-spacing:1px;margin-top:2px}
+/* TOOL REC BADGE */
+.tool{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:3px 10px;border-radius:6px;margin:2px 4px 2px 0;white-space:nowrap}
+.tool-gpt{background:rgba(16,163,127,.12);color:#10a37f}.tool-gem{background:rgba(66,133,244,.12);color:#4285f4}.tool-cla{background:rgba(204,120,50,.12);color:#cc7832}.tool-per{background:rgba(32,191,196,.12);color:#20bfc4}.tool-cop{background:rgba(150,120,255,.12);color:#9678ff}.tool-grk{background:rgba(255,75,75,.12);color:#ff4b4b}.tool-n8n{background:rgba(234,79,36,.12);color:#ea4f24}.tool-not{background:rgba(255,255,255,.12);color:#fff}.tool-ocl{background:rgba(0,200,150,.12);color:#00c896}.tool-oll{background:rgba(204,204,204,.12);color:#ccc}.tool-any{background:var(--yld);color:var(--yl)}
+/* GRID */
+.ogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:900px){.ogrid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.ogrid{grid-template-columns:1fr}}
+.ocard{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:14px;display:flex;gap:12px;align-items:flex-start;transition:border-color .2s}.ocard:hover{border-color:var(--ac)}
+.db{flex-shrink:0;width:38px;height:38px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px}
+.ocard h3{font-size:13px;font-weight:600;margin-bottom:2px}.ocard p{font-size:11px;color:var(--tm);line-height:1.5}
+.tt{display:inline-block;font-size:10px;font-weight:600;padding:2px 8px;border-radius:4px;margin-top:3px;background:var(--s2);color:var(--tm)}
+.phase-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin:20px 0 10px;padding:6px 14px;border-radius:6px;display:inline-block}
+/* DAY */
+.ds{padding:44px 0 20px;border-top:1px solid var(--b)}.dh{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.dn{font-family:'DM Serif Display',serif;font-size:46px;line-height:1}.dm h2{font-family:'DM Serif Display',serif;font-size:21px}.dm .ti{font-size:13px;color:var(--tm)}
+.di{color:var(--tm);margin:10px 0 24px;font-size:14px;max-width:760px}
+/* BLOCKS */
+.bk{background:var(--s);border:1px solid var(--b);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.bh{padding:13px 16px;display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none}.bh:hover{background:var(--s2)}
+.bt{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;padding:3px 10px;border-radius:4px;flex-shrink:0}
+.t-th{background:var(--prd);color:var(--pr)}.t-pr{background:var(--grd);color:var(--gr)}.t-ex{background:var(--ord);color:var(--or)}.t-pj{background:var(--bld);color:var(--bl)}.t-ck{background:var(--yld);color:var(--yl)}.t-bn{background:var(--rdd);color:var(--rd)}.t-fw{background:var(--pkd);color:var(--pk)}
+.bn{font-weight:600;font-size:13px;flex:1}.bti{font-size:11px;color:var(--tm);flex-shrink:0}.btg{font-size:16px;color:var(--tm);transition:transform .2s;flex-shrink:0}
+.bk.open .btg{transform:rotate(180deg)}
+.bc{display:none;padding:0 18px 18px;font-size:14px}.bk.open .bc{display:block}
+.bc h4{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--ac);margin:14px 0 6px}.bc h4:first-child{margin-top:0}
+.bc p{margin-bottom:9px;line-height:1.75}.bc ul,.bc ol{margin:6px 0 10px 18px}.bc li{margin-bottom:5px;line-height:1.6}
+code{font-family:'JetBrains Mono',monospace;background:var(--s2);padding:2px 6px;border-radius:4px;font-size:12px;color:var(--ac)}
+pre{background:var(--s2);border:1px solid var(--b);border-radius:8px;padding:14px;overflow-x:auto;margin:8px 0 12px;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.6;color:var(--t)}
+.tip{background:var(--acd);border-left:3px solid var(--ac);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;font-size:13px}.tip strong{color:var(--ac)}
+.warn{background:var(--ord);border-left:3px solid var(--or);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;font-size:13px}.warn strong{color:var(--or)}
+.ex{background:var(--bld);border-left:3px solid var(--bl);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;font-size:13px}.ex strong{color:var(--bl)}
+.shape{background:var(--pkd);border-left:3px solid var(--pk);padding:10px 14px;border-radius:0 8px 8px 0;margin:10px 0;font-size:13px}.shape strong{color:var(--pk)}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:12px}th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--b)}th{font-weight:600;font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:var(--tm);background:var(--s2)}
+.cl{list-style:none;margin-left:0!important}.cl li::before{content:'☐ ';color:var(--ac);font-size:14px}
+.footer{padding:44px 0;border-top:1px solid var(--b);text-align:center;color:var(--tm);font-size:13px}
+/* SHAPE VISUAL */
+.shape-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}@media(max-width:700px){.shape-grid{grid-template-columns:1fr}}
+.shape-card{background:var(--s2);border-radius:10px;padding:14px;text-align:center;border:1px solid var(--b)}
+.shape-card .letter{font-family:'DM Serif Display',serif;font-size:32px;margin-bottom:4px}
+.shape-card .word{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--tm)}
+.shape-card .desc{font-size:12px;margin-top:6px;color:var(--t)}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="ctr">
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="lang-bar">
+    <button class="lbtn on" onclick="setLang('en')">English</button>
+    <button class="lbtn" onclick="setLang('hi')">Hinglish</button>
+  </div>
+  <div class="theme-bar">
+    <button class="tbtn on" id="darkBtn" onclick="setTheme('dark')">Dark</button>
+    <button class="tbtn" id="lightBtn" onclick="setTheme('light')">Light</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">● 15-Day Master AI Plan</div>
+  <h1 class="en">15-Day AI Orchestration Masterclass</h1>
+  <h1 class="hi">15-Day AI Orchestration Masterclass</h1>
+  <p class="en">A senior orchestrator's complete knowledge transfer — 30 hours of hands-on training. Learn the SHAPE Framework, master every major AI platform, build agentic workflows, and become the person everyone else asks for help. Tool-agnostic: we use the RIGHT tool for every task.</p>
+  <p class="hi">Ek senior orchestrator ka complete knowledge transfer — 30 ghante ka hands-on training. SHAPE Framework seekho, har major AI platform master karo, agentic workflows banao, aur wo insaan bano jisse baaki sab help maangte hain. Tool-agnostic: har task ke liye RIGHT tool use karenge.</p>
+  <div class="srow">
+    <div><div class="sn">30h</div><div class="sl">Total Time</div></div>
+    <div><div class="sn">85%</div><div class="sl">Practical</div></div>
+    <div><div class="sn">15</div><div class="sl">Days</div></div>
+    <div><div class="sn">62</div><div class="sl">Exercises</div></div>
+    <div><div class="sn">8</div><div class="sl">Projects</div></div>
+    <div><div class="sn">6+</div><div class="sl">AI Tools</div></div>
+  </div>
+</section>
+
+<!-- TOOL LEGEND -->
+<div style="background:var(--s);border:1px solid var(--b);border-radius:12px;padding:16px 20px;margin-bottom:32px">
+  <div style="font-weight:700;font-size:13px;margin-bottom:10px" class="en">Tool Recommendations — Every exercise tells you exactly which tool & model to use</div>
+  <div style="font-weight:700;font-size:13px;margin-bottom:10px" class="hi">Tool Recommendations — Har exercise mein exactly bataya hai kaunsa tool & model use karna hai</div>
+  <div style="display:flex;flex-wrap:wrap;gap:6px">
+    <span class="tool tool-gpt">ChatGPT / GPT-5.4</span>
+    <span class="tool tool-gem">Gemini / Deep Research</span>
+    <span class="tool tool-cla">Claude / Opus / Sonnet</span>
+    <span class="tool tool-per">Perplexity / Computer</span>
+    <span class="tool tool-cop">Copilot / Microsoft</span>
+    <span class="tool tool-grk">Grok / xAI</span>
+    <span class="tool tool-ocl">OpenClaw / Agent Platform</span>
+    <span class="tool tool-oll">Ollama / Local AI</span>
+    <span class="tool tool-n8n">n8n / Make.com</span>
+    <span class="tool tool-not">Notion / Docs</span>
+    <span class="tool tool-any">Any LLM</span>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section class="overview-section">
+  <h2 class="section-title en">Course Architecture — 3 Phases, 15 Days</h2>
+  <h2 class="section-title hi">Course Architecture — 3 Phases, 15 Din</h2>
+  
+  <div class="phase-label" style="background:var(--prd);color:var(--pr)">Phase 1 · Foundation & Frameworks (Days 1-5)</div>
+  <div class="ogrid" style="margin-bottom:20px">
+    <div class="ocard"><div class="db" style="background:var(--prd);color:var(--pr)">01</div><div><h3>AI Types + SHAPE Framework</h3><p>Rule→Predictive→Generative→Agentic. The SHAPE mental model for staying relevant.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--grd);color:var(--gr)">02</div><div><h3>Context Engineering Masterclass</h3><p>Beyond prompting: vocabulary, SOPs, XML structuring, few-shot, chain-of-thought.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--bld);color:var(--bl)">03</div><div><h3>Model Selection & LLM Aggregators</h3><p>GPT vs Gemini vs Claude vs Grok vs Perplexity. When to use which. Aggregator strategy.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--ord);color:var(--or)">04</div><div><h3>Platform Deep Dives — Part 1</h3><p>Claude ecosystem + ChatGPT advanced features. Projects, Artifacts, Code Interpreter.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--acd);color:var(--ac)">05</div><div><h3>Platform Deep Dives — Part 2</h3><p>Gemini, Perplexity Computer, Copilot, Grok. Connectors & real-world workflows.</p><span class="tt">2h</span></div></div>
+  </div>
+
+  <div class="phase-label" style="background:var(--grd);color:var(--gr)">Phase 2 · SHAPE Applied + Agent Building (Days 6-10)</div>
+  <div class="ogrid" style="margin-bottom:20px">
+    <div class="ocard"><div class="db" style="background:var(--yld);color:var(--yl)">06</div><div><h3>S — SOP-Driven Organizations</h3><p>Writing SOPs that agents can execute. Documentation as moat. Notion + Skills.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--rdd);color:var(--rd)">07</div><div><h3>H — Human in the Loop</h3><p>Deterministic vs non-deterministic. Pattern finding. Baseline vs finish line.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--pkd);color:var(--pk)">08</div><div><h3>A+P+E — Arbitrage, Moats & Employability</h3><p>Distribution > product. Tent vs house learning. Staying relevant in 2030.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--prd);color:var(--pr)">09</div><div><h3>Agent Architecture & First Build</h3><p>LLM + Memory + Tools. Triggers, connectors, sub-agents. Build your first agent.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--grd);color:var(--gr)">10</div><div><h3>Multi-Agent Systems & LLM Council</h3><p>Agent orchestration, parallel execution, quality-gated routing, council debate.</p><span class="tt">2h</span></div></div>
+  </div>
+
+  <div class="phase-label" style="background:var(--bld);color:var(--bl)">Phase 3 · Production Workflows + Capstone (Days 11-15)</div>
+  <div class="ogrid">
+    <div class="ocard"><div class="db" style="background:var(--bld);color:var(--bl)">11</div><div><h3>Sales & Outreach Pipelines</h3><p>Apollo + Perplexity + Gamma. Lead gen, POC finding, proposal automation.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--ord);color:var(--or)">12</div><div><h3>Marketing & Content Production</h3><p>Veo3, Freepik, thumbnail workflows. Topic → Script → Visual pipeline.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--acd);color:var(--ac)">13</div><div><h3>Finance, Product & API Mastery</h3><p>Financial analysis, DCF modeling, structured outputs, function calling.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--yld);color:var(--yl)">14</div><div><h3>Quality, Cost & Evaluation</h3><p>Prompt versioning, A/B testing, cost optimization, fallback chains, security.</p><span class="tt">2h</span></div></div>
+    <div class="ocard"><div class="db" style="background:var(--rdd);color:var(--rd)">15</div><div><h3>Capstone: Your AI Operating System</h3><p>Audit, build, connect, deploy. 30-day improvement plan. AI Champions model.</p><span class="tt">2h</span></div></div>
+  </div>
+</section>
+
+<!-- ============ DAY 1 ============ -->
+<section class="ds" id="d1">
+  <div class="dh"><div class="dn" style="color:var(--pr)">01</div><div class="dm"><h2>The AI Landscape + SHAPE Framework</h2><div class="ti">2 hours · 20 min theory + 100 min hands-on</div></div></div>
+  <p class="di en">Before you touch any tool, you need TWO mental models: the four types of AI and the SHAPE framework for staying relevant. These aren't buzzwords — they're survival architecture for the next 5 years.</p>
+  <p class="di hi">Kisi bhi tool ko haath lagane se pehle, aapko DO mental models chahiye: AI ke chaar types aur SHAPE framework jo aapko relevant rakhega. Ye buzzwords nahi hain — ye agle 5 saal ke liye survival architecture hai.</p>
+
+  <div class="bk open">
+    <div class="bh" onclick="tog(this)"><span class="bt t-th">Theory</span><span class="bn">The Four Types of AI + Combined Workflow</span><span class="bti">10 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>The Four Layers of AI Mastery</h4>
+      <p class="en">To orchestrate effectively, you must understand where a tool sits. <strong>Rule-Based</strong> AI is your guardrail — it ensures compliance. <strong>Predictive</strong> AI is your navigator — it tells you where the market is going. <strong>Generative</strong> AI is your creator — it builds the first draft. <strong>Agentic</strong> AI is your manager — it oversees the entire execution.</p>
+      <p class="hi">Effectively orchestrate karne ke liye, aapko pata hona chahiye tool kahan baithta hai. <strong>Rule-Based</strong> AI aapka guardrail hai. <strong>Predictive</strong> AI aapka navigator hai. <strong>Generative</strong> AI aapka creator hai. <strong>Agentic</strong> AI aapka manager hai jo poora execution dekhta hai.</p>
+      <table>
+        <tr><th>Type</th><th>What It Does</th><th>Best Tool Example</th><th>Free Alternative</th><th>Business Use</th></tr>
+        <tr><td><strong>Rule-Based</strong></td><td>Follows IF/THEN logic your org defines</td><td>Zapier, n8n, <span class="tool tool-oll">Ollama (Local)</span></td><td>n8n Self-hosted</td><td>Compliance, routing, approvals</td></tr>
+        <tr><td><strong>Predictive</strong></td><td>Analyzes data to forecast what's coming</td><td>ChatGPT Code Interpreter, Gemini</td><td>ChatGPT Free, Gemini Free</td><td>Revenue forecast, churn, fraud</td></tr>
+        <tr><td><strong>Generative</strong></td><td>Creates new content from context</td><td>Claude, ChatGPT, Gemini, Grok</td><td>Claude Free, HuggingChat, Poe</td><td>Drafting, code, proposals, comms</td></tr>
+        <tr><td><strong>Agentic</strong></td><td>Plans, acts, self-corrects autonomously</td><td>Perplexity Computer, n8n, Claude Code</td><td>Perplexity Free (5/day)</td><td>End-to-end workflow execution</td></tr>
+      </table>
+      
+      <h4 class="en">The Combined Pipeline: A Real-World Case Study</h4>
+      <p class="en"><strong>Scenario:</strong> A luxury resort receives a booking inquiry for a complex 14-day itinerary.</p>
+      <ol class="en">
+        <li><strong>Rule-Based:</strong> Filters inquiry. Is it spam? Is the requested date available? (n8n)</li>
+        <li><strong>Predictive:</strong> Analyzes historical data. What is the probability this guest will cancel? Should we offer a discount? (GPT Code Interpreter)</li>
+        <li><strong>Generative:</strong> Drafts a personalized 14-day itinerary based on the guest's past preferences and resort amenities. (Claude)</li>
+        <li><strong>Agentic:</strong> Checks flight availability, confirms local guide schedules, and sends the final proposal. If a guide is busy, it finds an alternative without human intervention. (Perplexity Computer)</li>
+      </ol>
+      <p class="hi"><strong>Scenario:</strong> Ek luxury resort ko 14-day itinerary ke liye inquiry milti hai.</p>
+      <ol class="hi">
+        <li><strong>Rule-Based:</strong> Inquiry filter karta hai. Spam toh nahi? Date available hai?</li>
+        <li><strong>Predictive:</strong> Historical data analyze karta hai. Cancellation ki probability kya hai? Discount dena chahiye?</li>
+        <li><strong>Generative:</strong> Personalized itinerary draft karta hai guest ki preferences ke hisaab se.</li>
+        <li><strong>Agentic:</strong> Flights check karta hai, guides confirm karta hai, aur proposal bhejta hai. Agar guide busy hai toh autonomously doosra dhundta hai.</li>
+      </ol>
+      <div class="tip en"><strong>Key Insight:</strong> AI Tool = restricted to one category. AI Agent = hops across multiple tools, takes a GOAL (not a prompt), and works autonomously. If your "agent" can't escape a chatbox and use multiple applications, it's just a smarter chatbot.</div>
+      <div class="tip hi"><strong>Key Insight:</strong> AI Tool = ek hi category mein restricted. AI Agent = multiple tools ke beech hop karta hai, GOAL leta hai (prompt nahi), aur autonomously kaam karta hai. Agar aapka "agent" chatbox se bahar nikal ke multiple applications use nahi kar raha, toh wo bas ek smarter chatbot hai.</div>
+    </div>
+  </div>
+
+  <div class="bk open">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw">Framework</span><span class="bn">The SHAPE Framework — Your 5-Year Survival Guide</span><span class="bti">10 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <div class="shape en"><strong>Source:</strong> Ansh Mehra's framework, battle-tested across hundreds of companies. In the age of AI, your technical skills are a commodity. Your framework — the way you think and build — is your ONLY moat.</div>
+      <div class="shape hi"><strong>Source:</strong> Ansh Mehra ka framework, hundreds of companies mein battle-tested. AI ke age mein, technical skills commodity hain. Aapka framework — aapka sochne aur build karne ka tarika — hi aapka moat hai.</div>
+      <div class="shape-grid">
+        <div class="shape-card">
+          <div class="letter" style="color:var(--or)">S</div>
+          <div class="word">SOP-Driven</div>
+          <div class="desc en">Build the logic first. If a human can't follow your instructions, an agent definitely can't. Document every hidden variable.</div>
+          <div class="desc hi">Logic pehle banao. Agar koi human aapki instructions follow nahi kar sakta, toh agent toh bilkul nahi kar payega. Saare hidden variables document karo.</div>
+        </div>
+        <div class="shape-card">
+          <div class="letter" style="color:var(--gr)">H</div>
+          <div class="word">Human in Loop</div>
+          <div class="desc en">AI gives you 80% (baseline). You add the 20% (taste, judgment, context). Never hit "send" without a human sanity check.</div>
+          <div class="desc hi">AI aapko 80% deta hai (baseline). Aap 20% add karte ho (taste, judgment). Bina human sanity check ke kabhi "send" mat karo.</div>
+        </div>
+        <div class="shape-card">
+          <div class="letter" style="color:var(--bl)">A</div>
+          <div class="word">Arbitrage</div>
+          <div class="desc en">The gap between what is possible and what is practiced. Stay in the gap. Learn new tools weekly; uproot your tent often.</div>
+          <div class="desc hi">Possible aur practice ke beech ka gap. Us gap mein raho. Har hafte naye tools seekho; apna tent baar-baar ukhado.</div>
+        </div>
+        <div class="shape-card">
+          <div class="letter" style="color:var(--pr)">P</div>
+          <div class="word">Product ≠ Moat</div>
+          <div class="desc en">Anyone can clone your software. No one can clone your distribution, your reputation, and the trust you've built.</div>
+          <div class="desc hi">Software koi bhi clone kar sakta hai. Aapki distribution aur trust koi clone nahi kar sakta. Wo hai asli moat.</div>
+        </div>
+        <div class="shape-card">
+          <div class="letter" style="color:var(--pk)">E</div>
+          <div class="word">Employable</div>
+          <div class="desc en">Are you a tool-user or a problem-solver? Tool-users get replaced. Problem-solvers use AI to become 10x more valuable.</div>
+          <div class="desc hi">Aap tool-user ho ya problem-solver? Tool-users replace ho jayenge. Problem-solvers AI use karke 10x valuable bante hain.</div>
+        </div>
+      </div>
+      <h4 class="en">The SHAPE Mindset in Practice</h4>
+      <p class="en">Imagine you're hiring a content agency. Agency A uses AI to generate 100 posts (no human review). Agency B uses AI to generate 100 angles, selects the top 5 (human judgment), and builds a custom distribution pipeline (moat). Agency B is following SHAPE. Agency A is just waiting to be replaced by a $20/mo subscription.</p>
+      <p class="hi">Socho aap ek agency hire kar rahe ho. Agency A AI se 100 posts generate karti hai (bina review ke). Agency B AI se 100 angles nikalti hai, top 5 select karti hai (human judgment), aur distribution pipeline banati hai (moat). Agency B SHAPE follow kar rahi hai. Agency A bas $20/mo subscription se replace hone ka wait kar rahi hai.</p>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 1 — Classify 20 Tasks (Right Tool for Each)</span><span class="bti">25 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Mastering Task Classification</h4>
+      <p class="en">Open <span class="tool tool-per">Perplexity</span> (best for research + reasoning combined). Before classifying, ask Perplexity: "What are the common friction points in [Task] for a mid-sized design studio?" Use that research to determine if the task is Rule-Based, Predictive, Generative, or Agentic.</p>
+      <p class="hi"><span class="tool tool-per">Perplexity</span> kholo (research + reasoning ke liye best). Classify karne se pehle, Perplexity se poochho: "[Task] mein friction points kya hote hain?" Us research ko use karke AI type decide karo.</p>
+      <h4 class="en">The 20-Task Drill (First 10)</h4>
+      <ol>
+        <li>Approve purchase orders based on budget thresholds → <strong>Rule-Based</strong> → <span class="tool tool-n8n">n8n/Zapier</span> → <em>Free: n8n Self-hosted</em></li>
+        <li>Predict which project will overrun budget → <strong>Predictive</strong> → <span class="tool tool-gpt">ChatGPT Code Interpreter</span> → <em>Free: ChatGPT Free</em></li>
+        <li>Draft a client email for a change request → <strong>Generative</strong> → <span class="tool tool-cla">Claude Sonnet</span> → <em>Free: Claude Free</em></li>
+        <li>Research competitors, compile report, email to MD → <strong>Agentic</strong> → <span class="tool tool-per">Perplexity Computer</span> → <em>Free: Perplexity Free</em></li>
+        <li>Route support tickets to right department → <strong>Rule-Based</strong> → <span class="tool tool-n8n">n8n + AI classifier</span> → <em>Free: n8n Self-hosted</em></li>
+        <li>Forecast next quarter's material costs → <strong>Predictive</strong> → <span class="tool tool-gem">Gemini + Sheets</span> → <em>Free: Gemini Free</em></li>
+        <li>Generate 3 Instagram post variations → <strong>Generative</strong> → <span class="tool tool-gpt">ChatGPT + DALL-E</span> → <em>Free: Bing Image Creator</em></li>
+        <li>Monitor construction timeline, alert on delays → <strong>Agentic</strong> → <span class="tool tool-n8n">n8n + Slack</span> → <em>Free: n8n Self-hosted</em></li>
+        <li>Ensure all contracts have arbitration clause → <strong>Rule-Based</strong> → <span class="tool tool-cla">Claude + regex</span> → <em>Free: Claude Free</em></li>
+        <li>Detect unusual payment patterns → <strong>Predictive</strong> → <span class="tool tool-gpt">GPT Code Interpreter</span> → <em>Free: ChatGPT Free</em></li>
+      </ol>
+      <p class="en"><strong>Assignment:</strong> Add 10 more tasks from YOUR business. For each, describe the 'Happy Path' and one 'Edge Case' that would require human intervention. This is your first AI routing playbook.</p>
+      <p class="hi"><strong>Assignment:</strong> Apne business se 10 aur tasks add karo. Har task ke liye 'Happy Path' aur ek 'Edge Case' describe karo jahan human chahiye. Ye aapka pehla AI routing playbook hai.</p>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 2 — Build a Rule-Based Classifier</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p class="en"><span class="tool tool-gem">Gemini 2.5 Pro</span> — best for structured classification with Google ecosystem integration.</p>
+      <p class="hi"><span class="tool tool-gem">Gemini 2.5 Pro</span> — structured classification ke liye best hai Google ecosystem integration ke saath.</p>
+      <pre>You are a project intake classifier for a design studio.
+
+RULES:
+1. Budget > $500K AND type = "hospitality" → Route: Senior Partner
+2. Budget > $500K AND type = "residential" → Route: Design Director  
+3. Budget $100K-$500K → Route: Project Manager
+4. Budget < $100K → Route: Junior Designer
+5. Location = "international" → Add flag: LOGISTICS_REVIEW
+6. Timeline < 3 months → Add flag: FAST_TRACK
+
+Classify: Boutique resort, $1.2M, Hospitality, 8 months, São Tomé
+
+Output: Route, Flags, Confidence, Reasoning (1 sentence)</pre>
+      <h4 class="en">Then Test Edge Cases</h4>
+      <h4 class="hi">Phir Edge Cases Test Karo</h4>
+      <ol>
+        <li class="en">Change budget to $80K — does routing change correctly?</li><li class="hi">Budget $80K karo — routing sahi change ho raha hai?</li>
+        <li class="en">Add contradictory rule — how does Gemini handle conflict vs how does Claude handle it?</li><li class="hi">Contradictory rule add karo — Gemini conflict kaise handle karta hai vs Claude?</li>
+        <li class="en">Now run the SAME prompt on <span class="tool tool-cla">Claude</span> and <span class="tool tool-gpt">ChatGPT</span>. Compare.</li><li class="hi">Ab SAME prompt <span class="tool tool-cla">Claude</span> aur <span class="tool tool-gpt">ChatGPT</span> pe run karo. Compare karo.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 3 — AI as Baseline, Not Finish Line</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <div class="warn en"><strong>Critical Concept:</strong> Most people use AI as their finish line. This is a fatal mistake. AI output is always generic because it's based on the 'average' of its training data. If you ship the baseline, you ship mediocrity. By 2030, the average human will be dumber than AI — because they stopped doing the 'Last Mile' work.</div>
+      <div class="warn hi"><strong>Critical Concept:</strong> Zyaadatar log AI ko finish line samajhte hain. Ye fatal mistake hai. AI output generic hota hai kyunki wo average data pe based hai. Agar aap baseline ship karte ho, toh aap mediocrity ship kar rahe ho. 2030 tak average human AI se dumber hoga kyunki usne 'Last Mile' kaam band kar diya.</div>
+      <p class="en">Use <span class="tool tool-cla">Claude Sonnet</span> for this (best long-form writing):</p>
+      <p class="hi">Iske liye <span class="tool tool-cla">Claude Sonnet</span> use karo (best long-form writing):</p>
+      <pre>Write a 500-word investor memo for a luxury eco-resort.
+Location: Tropical island. 14 villas. CKD furniture from India.
+Cost: $18M. Target IRR: 22% over 7 years.
+Audience: Skeptical PE investors. Tone: Confident, data-driven.</pre>
+      <h4 class="en">The 3-Step Human Build</h4>
+      <ol class="en">
+        <li><strong>Audit:</strong> Paste output into <span class="tool tool-gpt">ChatGPT</span>. Ask: "What are the 3 weakest arguments here? What would a skeptical PE investor hate about this?"</li>
+        <li><strong>Refine:</strong> Take those weaknesses back to Claude. Say: "Address these 3 points by adding detail on supply chain resilience and CKD assembly logic."</li>
+        <li><strong>Last Mile (Taste):</strong> Now YOU spend 15 min. Change the opening sentence. Add one real-world anecdote only a human would know. Inject your unique 'voice'. This makes it 10x more persuasive than any raw AI output.</li>
+      </ol>
+      <p class="hi"><strong>3-Step Human Build:</strong></p>
+      <ol class="hi">
+        <li><strong>Audit:</strong> Output <span class="tool tool-gpt">ChatGPT</span> mein paste karo. Poochho: "Investor ko isme kya bura lagega?"</li>
+        <li><strong>Refine:</strong> Wo points Claude ko do: "Inhe supply chain aur assembly logic add karke fix karo."</li>
+        <li><strong>Last Mile:</strong> Ab AAP 15 min spend karo. Opening line change karo. Ek real anecdote dalo jo sirf human ko pata ho. Apni 'voice' inject karo.</li>
+      </ol>
+      <div class="tip en"><strong>First Mile = AI (Efficiency). Last Mile = Human (Judgment & Taste).</strong> AI handles the volume; you handle the value. The more generic the input, the more generic the baseline. Your specialized vocabulary (Day 2) determines the quality of your first mile.</div>
+      <div class="tip hi"><strong>First Mile = AI (Efficiency). Last Mile = Human (Judgment & Taste).</strong> AI volume handle karta hai; aap value handle karte ho. Specialized vocabulary (Day 2) aapke first mile ki quality decide karegi.</div>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-ex">Exercise</span><span class="bn">Exercise 4 — Design a Combined Workflow on Paper</span><span class="bti">15 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p class="en">Scenario: "New restaurant opening in Goa. Analyze 10 competitors, generate pricing strategy, produce investor report."</p>
+      <p class="hi">Scenario: "Goa mein naya restaurant khulne wala hai. 10 competitors analyze karo, pricing strategy banao, investor report produce karo."</p>
+      <pre>STEP 1 [Agentic + Research] → Perplexity Computer
+  Searches, scrapes menus, collects pricing data
+
+STEP 2 [Predictive + Analysis] → ChatGPT Code Interpreter  
+  Statistical analysis, pricing gaps, opportunity mapping
+
+STEP 3 [Rule-Based] → Your SOP rules in n8n
+  Apply: min margin 65%, no item below ₹200
+
+STEP 4 [Generative] → Claude Opus (best for investor docs)
+  Generate polished investor report
+
+STEP 5 [Human Review] → YOU
+  MD reviews, requests changes. Loop back if needed.</pre>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-ck">Checkpoint</span><span class="bn">Day 1 — Self Assessment</span><span class="bti">5 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <ul class="cl">
+        <li>Name all 4 AI types with 3 examples each</li>
+        <li>Explain the SHAPE framework from memory (all 5 letters)</li>
+        <li>Classify any business task into correct AI type in 10 seconds</li>
+        <li>Explain "baseline vs finish line" concept to someone non-technical</li>
+        <li>Know when to use Perplexity vs Claude vs ChatGPT vs Gemini</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 2 ============ -->
+<section class="ds" id="d2">
+  <div class="dh"><div class="dn" style="color:var(--gr)">02</div><div class="dm"><h2>Context Engineering Masterclass</h2><div class="ti">2 hours · 10 min theory + 110 min hands-on</div></div></div>
+  <p class="di en">Prompt engineering is dead. The real skill is CONTEXT ENGINEERING — your ability to tell AI who you are, what problem you're solving, what your constraints are, and what you expect. If you can describe what you want, you win. If you can't, no amount of prompt tricks will help.</p>
+  <p class="di hi">Prompt engineering mar chuki hai. Asli skill hai CONTEXT ENGINEERING — AI ko batane ki ability ki aap kaun ho, kaunsi problem solve kar rahe ho, constraints kya hain, aur expectations kya hain. Agar aap describe kar sakte ho ki kya chahiye, toh aap jeet gaye. Agar nahi kar sakte, toh koi bhi prompt trick kaam nahi aayegi.</p>
+
+  <div class="bk open">
+    <div class="bh" onclick="tog(this)"><span class="bt t-th">Theory</span><span class="bn">Context Engineering > Prompt Engineering</span><span class="bti">10 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <div class="shape en"><strong>From SHAPE [S]:</strong> "If you put a stupid prompt into Gemini, Gemini Deep Research will automatically improve your prompt. So prompt engineering is not the real skill. It's CONTEXT engineering — the ability to tell AI who I am, why I'm solving this problem, what my constraints are, and what I expect." — Ansh Mehra</div>
+      <div class="shape hi"><strong>SHAPE [S] se:</strong> "Agar aap Gemini mein stupid prompt daaloge toh Gemini Deep Research automatically aapka prompt improve kar dega. Toh prompt engineering actual skill nahi hai. Ye hai CONTEXT engineering — AI ko batana ki main kaun hoon, ye problem kyun solve kar raha hoon, mere constraints kya hain, aur meri expectation kya hai." — Ansh Mehra</div>
+      <h4>The 7 Layers of Advanced Context</h4>
+      <p class="en">Context is not just 'instructions'. It's an environmental build. Each layer acts as a filter that narrows the 'latent space' of the LLM to only the high-quality results you need.</p>
+      <p class="hi">Context sirf 'instructions' nahi hai. Ye ek environmental build hai. Har layer ek filter ki tarah kaam karti hai jo LLM ke 'latent space' ko sirf high-quality results tak narrow kar deti hai.</p>
+      <table>
+        <tr><th>Layer</th><th>Purpose</th><th>Free Practice Tool</th><th>Why It Matters</th></tr>
+        <tr><td>1. Identity</td><td>WHO you are and your expertise</td><td>Claude Free</td><td>Sets the vocabulary level of response</td></tr>
+        <tr><td>2. Problem</td><td>WHAT problem you're solving</td><td>ChatGPT Free</td><td>Focuses the entire response</td></tr>
+        <tr><td>3. Why</td><td>WHY this matters / business context</td><td>Gemini Free</td><td>Prevents generic answers</td></tr>
+        <tr><td>4. Constraints</td><td>Limits, rules, non-negotiables</td><td>Poe.com</td><td>Kills hallucination and fluff</td></tr>
+        <tr><td>5. Format</td><td>Exact output structure</td><td>Claude (Artifacts)</td><td>Gets usable output first time</td></tr>
+        <tr><td>6. Examples</td><td>What GOOD looks like</td><td>Any LLM</td><td>10x quality improvement</td></tr>
+        <tr><td>7. Edge Cases</td><td>What if things go wrong?</td><td>ChatGPT Code Interpreter</td><td>Handles "unhappy paths"</td></tr>
+      </table>
+      <div class="warn en"><strong>Vocabulary = Moat:</strong> An interior designer sees "lumen, column light, gold slide" where you see "wood, beige, normal light." When that designer prompts an AI tool, they get accurate results 10x faster — because they can DESCRIBE what they want. Your vocabulary determines your AI output quality. If you can't name it, you can't prompt it.</div>
+      <div class="warn hi"><strong>Vocabulary = Moat:</strong> Ek interior designer dekhta hai "lumen, column light, gold slide" jahan aap dekhte ho "wood, beige, normal light." Jab wo designer AI tool ko prompt karta hai, usse accurate results 10x faster milte hain. Aapki vocabulary aapke AI output ki quality decide karti hai. Agar aap naam nahi le sakte, toh aap prompt nahi kar sakte.</div>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 1 — XML Structured Context (Claude's Superpower)</span><span class="bti">25 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p><span class="tool tool-cla">Claude Sonnet 4.5</span> — specifically trained on XML tags for structural parsing. This is where Claude genuinely outperforms others. XML tags act as anchors that prevent 'attention drift' in long prompts.</p>
+      <pre>&lt;identity&gt;
+Senior market research analyst, luxury hospitality, emerging tropical markets
+&lt;/identity&gt;
+
+&lt;problem&gt;
+Competitive analysis: 3 existing resorts vs our proposed 5-star eco-resort
+&lt;/problem&gt;
+
+&lt;context&gt;
+Market: Small island nation, Gulf of Guinea. Limited competition.
+Target: European HNW, 35-60, eco-conscious. Budget: €15M development.
+&lt;/context&gt;
+
+&lt;format&gt;
+Markdown table: Resort A | Resort B | Resort C | Our Concept
+Rows: Price/night (EUR), Star rating, Rooms, USP, Weakness, 
+Sustainability score (1-10 with footnote justification)
+&lt;/format&gt;
+
+&lt;constraints&gt;
+- Realistic hypothetical data based on São Tomé e Príncipe market norms.
+- Every assumption tagged: [ASSUMPTION: reason]
+- No generic statements like "world-class" without specific metric backing.
+- Max 400 words total.
+&lt;/constraints&gt;
+
+&lt;edge_cases&gt;
+If data seems unreliable, flag it. If comparison unfair, explain why.
+If a resort is closed seasonally, note the impact on ROI.
+&lt;/edge_cases&gt;</pre>
+      <h4 class="en">Head-to-Head Testing Workflow</h4>
+      <ol class="en">
+        <li><strong>Claude:</strong> Run the prompt. Notice how it respects the XML structure and provides structured data within tags.</li>
+        <li><strong>ChatGPT:</strong> Run the same. It might ignore some XML tags but will give better 'creative' USPs.</li>
+        <li><strong>Gemini:</strong> Run the same. Use the 'Double Check' feature to verify the market data (São Tomé).</li>
+        <li><strong>The Audit:</strong> Take the results from all three. Ask Claude: "Synthesize these into a final report. Use the data depth from Gemini and the structure from your original output."</li>
+      </ol>
+      <p class="hi"><strong>Head-to-Head Testing Workflow:</strong></p>
+      <ol class="hi">
+        <li><strong>Claude:</strong> Prompt run karo. Dekho kaise XML tags structure ko maintain karte hain.</li>
+        <li><strong>ChatGPT:</strong> SAME run karo. Creative output better mil sakta hai.</li>
+        <li><strong>Gemini:</strong> Same run karo. 'Double Check' feature use karke market data verify karo.</li>
+        <li><strong>Audit:</strong> Teeno results ko Claude mein dalo aur bolo: "Final report synthesize karo Gemini ka data aur apna structure use karke."</li>
+      </ol>
+      <div class="tip en"><strong>Result Pattern:</strong> Claude typically handles XML structure best. Gemini gives more current data (grounded in search). ChatGPT balances creativity + structure. Know this — and route accordingly. The aggregator strategy (Day 3) depends on this knowledge.</div>
+      <div class="tip hi"><strong>Result Pattern:</strong> Claude XML structure best handle karta hai. Gemini current data mein lead karta hai. ChatGPT creativity aur structure balance karta hai. Ye jaano — aur accordingly route karo.</div>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 2 — Chain-of-Thought: Financial Modeling</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p><span class="tool tool-gpt">ChatGPT Code Interpreter</span> — best for math-heavy tasks because it actually RUNS Python code to verify calculations.</p>
+      <pre>A luxury villa development has these costs:
+- Land: $2.1M | Construction (14 villas): $8.4M  
+- Furniture (CKD from India): $1.2M | Shipping: $340K
+- Contingency: 12% | Marketing: $800K
+
+Sales: 10 villas at $1.8M each (40% Y1, 40% Y2, 20% Y3)
+Retained: 4 villas, $180K/yr rental from Year 2
+
+Calculate breakeven timeline. Show ALL calculations.
+Identify every assumption. Flag if numbers don't add up.
+Use Python to verify your math.</pre>
+      <p class="en">Then run the SAME problem on <span class="tool tool-cla">Claude (Extended Thinking)</span> — Claude won't run code but will show deeper reasoning chains. Compare which caught more edge cases.</p>
+      <p class="hi">Phir SAME problem <span class="tool tool-cla">Claude (Extended Thinking)</span> pe run karo — Claude code nahi chalayega but deeper reasoning chains dikhayega. Compare karo kisne zyaada edge cases catch kiye.</p>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 3 — The Vocabulary Test</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p class="en"><span class="tool tool-any">Any LLM</span> — This exercise tests YOUR vocabulary, not the tool's capability.</p>
+      <p class="hi"><span class="tool tool-any">Koi bhi LLM</span> — Ye exercise AAPKI vocabulary test karti hai, tool ki capability nahi.</p>
+      <h4 class="en">Round 1: Describe This Room (No AI)</h4>
+      <h4 class="hi">Round 1: Ye Room Describe Karo (Bina AI ke)</h4>
+      <p class="en">Look at the room you're in. Write a 100-word description. Be as specific as possible.</p>
+      <p class="hi">Jis room mein ho usse dekho. 100-word description likho. Jitna specific ho sake.</p>
+      <h4 class="en">Round 2: Ask AI to Create That Room</h4>
+      <h4 class="hi">Round 2: AI Ko Bolo Wo Room Banaye</h4>
+      <p>Paste your description into <span class="tool tool-gpt">ChatGPT + DALL-E</span> and ask it to generate an image. How close is it to your room?</p>
+      <h4 class="en">Round 3: An Expert's Version</h4>
+      <h4 class="hi">Round 3: Expert Ka Version</h4>
+      <p class="en">Ask <span class="tool tool-cla">Claude</span>: "Describe this room like an interior designer would, using technical terms: warm-toned wood paneling, recessed LED downlights at 3000K color temperature..." Then use THAT description in DALL-E. Notice the difference.</p>
+      <p class="hi">Ask <span class="tool tool-cla">Claude</span>: "Describe this room like an interior designer would, using technical terms..." Phir WO description DALL-E mein use karo. Fark dekho.</p>
+      <div class="tip en"><strong>This proves the vocabulary principle.</strong> Studies show: if you don't have a word for something, you can't spot it in the real world. If you have a word for a mental bias, you identify it faster. Your AI output quality = your vocabulary quality.</div>
+      <div class="tip hi"><strong>Ye vocabulary principle prove karta hai.</strong> Studies dikhati hain: agar aapke paas kisi cheez ke liye word nahi hai, toh aap usse real world mein spot nahi kar sakte. Aapki AI output quality = aapki vocabulary quality.</div>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 4 — System Prompt Design for Your Business</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p><span class="tool tool-cla">Claude Projects</span> — best for persistent system prompts that carry across conversations.</p>
+      <p class="en">Build a system prompt for YOUR domain. Use this template:</p>
+      <p class="hi">APNE domain ke liye system prompt banao. Ye template use karo:</p>
+      <pre>You are [ROLE] at [COMPANY TYPE].
+
+DOMAIN EXPERTISE: [List 4-5 specific areas]
+
+VOCABULARY: When I say "[term]" I mean [specific definition].
+When I say "[term]" I mean [specific definition].
+
+RULES:
+1. Always ask for [X] before making recommendations
+2. Format [financial data] as tables, never prose
+3. Flag assumptions with [ASSUMPTION: reason]
+4. If asked about [legal/regulatory], caveat with local counsel
+5. Maximum [X] options before asking for preference
+
+OUTPUT: Markdown. Section headers for 200+ words.
+End actionable responses with "Next Steps:" section.</pre>
+      <p class="en"><strong>Test it:</strong> Set this in Claude Projects. Ask 3 different questions. Does it consistently follow your rules? Then test in <span class="tool tool-gpt">ChatGPT Custom Instructions</span> — which platform maintains context better?</p>
+      <p class="hi"><strong>Test karo:</strong> Claude Projects mein set karo. 3 alag questions poocho. Kya consistently aapke rules follow ho rahe hain? Phir <span class="tool tool-gpt">ChatGPT Custom Instructions</span> mein test karo — kaunsa platform context better maintain karta hai?</p>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-ex">Exercise</span><span class="bn">Exercise 5 — 5 Prompt Patterns Drill (5 min each)</span><span class="bti">25 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <table>
+        <tr><th>Pattern</th><th>Best Tool</th><th>Prompt</th></tr>
+        <tr><td>Persona Stacking</td><td><span class="tool tool-cla">Claude</span></td><td>"Answer as 3 experts simultaneously: structural engineer, interior designer, cost accountant. Each perspective on: teak vs bamboo for resort furniture."</td></tr>
+        <tr><td>Iterative Self-Critique</td><td><span class="tool tool-gpt">ChatGPT</span></td><td>"Write a 200-word summary. Critique it with 3 weaknesses. Rewrite fixing all 3."</td></tr>
+        <tr><td>Constraint Stacking</td><td><span class="tool tool-gem">Gemini</span></td><td>"Explain CKD manufacturing in 5 sentences. Each under 20 words. No jargon. A 12-year-old must understand."</td></tr>
+        <tr><td>Adversarial Testing</td><td><span class="tool tool-grk">Grok</span></td><td>"Destroy this business plan. Find every flaw, unrealistic assumption, risk I missed. Be ruthless."</td></tr>
+        <tr><td>Multi-Model Debate</td><td><span class="tool tool-per">Perplexity</span></td><td>"Research both sides of: Should luxury resorts use AI concierges? Give me the strongest argument FOR and AGAINST."</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 3 ============ -->
+<section class="ds" id="d3">
+  <div class="dh"><div class="dn" style="color:var(--bl)">03</div><div class="dm"><h2>Model Selection & LLM Aggregator Strategy</h2><div class="ti">2 hours · 15 min theory + 105 min hands-on</div></div></div>
+  <p class="di en">An orchestrator doesn't marry one model. The smartest move today is using LLM AGGREGATORS — Perplexity, Copilot — that let you switch between models mid-task. Today you build your personal routing playbook.</p>
+  <p class="di hi">Ek orchestrator ek model se shaadi nahi karta. Aaj ka sabse smart move hai LLM AGGREGATORS use karna — Perplexity, Copilot — jo aapko mid-task models switch karne dete hain. Aaj aap apna personal routing playbook banayenge.</p>
+
+  <div class="bk open">
+    <div class="bh" onclick="tog(this)"><span class="bt t-th">Theory</span><span class="bn">The Model Landscape + Aggregator Strategy</span><span class="bti">15 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>The Arbitrage of Aggregators</h4>
+      <p class="en">A tool-user uses one LLM. An orchestrator uses a stack. The moat is not 'knowing a prompt'; it's 'knowing the routing'. By using aggregators like Perplexity or Copilot, you arbitrage the compute cost and the intelligence of multiple companies simultaneously.</p>
+      <p class="hi">Tool-user ek LLM use karta hai. Orchestrator stack use karta hai. Moat 'prompt jaanne' mein nahi hai; 'routing jaanne' mein hai. Aggregators use karke aap multiple companies ki intelligence ko simultaneously arbitrage karte ho.</p>
+      <h4>Single LLMs vs Aggregators</h4>
+      <table>
+        <tr><th>Approach</th><th>Pro</th><th>Con</th><th>Free Version</th><th>Best For</th></tr>
+        <tr><td><strong>Single LLM</strong> (just ChatGPT)</td><td>Simple, consistent</td><td>Biased to one model's strengths</td><td>ChatGPT Free</td><td>Beginners, simple tasks</td></tr>
+        <tr><td><strong>LLM Aggregator</strong> (Perplexity, Copilot)</td><td>Switch models per task, best of all worlds</td><td>Learning curve, cost</td><td>Perplexity Free</td><td>Power users, business</td></tr>
+      </table>
+      <div class="shape en"><strong>From SHAPE [A] — Arbitrage:</strong> "If you can learn ChatGPT in 10 minutes, your competitor can too. That's why agentic is very difficult — building workflows is actually tough. People don't know what to build or how." The aggregator approach gives you structural advantage because you're always using the 'Alpha' model for any given week.</div>
+      <div class="shape hi"><strong>SHAPE [A] se — Arbitrage:</strong> "Agar tum ChatGPT 10 minute mein seekh sakte ho, tumhara competitor bhi seekh sakta hai. Agentic mushkil hai kyunki workflows banana tough hai. Aggregator approach aapko structural advantage deta hai kyunki aap hamesha us hafte ka 'Alpha' model use kar rahe hote ho."</div>
+      
+      <h4>The Advanced Model Routing Matrix (v2.0)</h4>
+      <p class="en">This matrix changes every 90 days. This is the current 'Ground Truth' for senior orchestrators.</p>
+      <p class="hi">Ye matrix har 90 days mein change hoti hai. Senior orchestrators ke liye ye current 'Ground Truth' hai.</p>
+      <table>
+        <tr><th>Task</th><th>Primary</th><th>Free Alternative</th><th>Why</th><th>Backup</th></tr>
+        <tr><td>Research + current data</td><td><span class="tool tool-per">Perplexity Pro</span></td><td>Perplexity Free</td><td>Real-time web search + citations</td><td><span class="tool tool-gem">Gemini Deep Research</span></td></tr>
+        <tr><td>Deep research reports</td><td><span class="tool tool-gem">Gemini Deep Research</span></td><td>Gemini Free (1.5 Pro)</td><td>20+ searches, synthesized report</td><td><span class="tool tool-per">Perplexity</span></td></tr>
+        <tr><td>Long-form writing</td><td><span class="tool tool-cla">Claude Sonnet/Opus</span></td><td>Claude Free (Sonnet)</td><td>Best prose, least generic</td><td><span class="tool tool-gpt">ChatGPT</span></td></tr>
+        <tr><td>Code generation</td><td><span class="tool tool-cla">Claude (Claude Code)</span></td><td>Bolt.new / Cursor (Free)</td><td>Superior code quality, fewer bugs</td><td><span class="tool tool-gpt">GPT Codex</span></td></tr>
+        <tr><td>Data analysis + charts</td><td><span class="tool tool-gpt">ChatGPT Code Interpreter</span></td><td>ChatGPT Free</td><td>Runs Python, generates visuals</td><td><span class="tool tool-gem">Gemini + Sheets</span></td></tr>
+        <tr><td>Image generation</td><td><span class="tool tool-gpt">ChatGPT + DALL-E / GPT-4o</span></td><td>Bing Image Creator</td><td>Best all-round image quality</td><td>Midjourney, Ideogram, Flux</td></tr>
+        <tr><td>Competitive intelligence</td><td><span class="tool tool-grk">Grok</span></td><td>X/Twitter Search</td><td>Real-time X/social data access</td><td><span class="tool tool-per">Perplexity</span></td></tr>
+        <tr><td>Complex reasoning</td><td><span class="tool tool-cla">Claude Extended Thinking</span></td><td>Claude Free (Thinking mode)</td><td>Deepest reasoning chains</td><td><span class="tool tool-gpt">GPT-5.2 Thinking</span></td></tr>
+        <tr><td>Enterprise workflow</td><td><span class="tool tool-cop">Microsoft Copilot</span></td><td>Copilot Free</td><td>Office 365 integration, legacy trust</td><td><span class="tool tool-gem">Gemini Workspace</span></td></tr>
+        <tr><td>Multi-step agent tasks</td><td><span class="tool tool-ocl">OpenClaw</span> / Perplexity</td><td>OpenClaw (Self-hosted)</td><td>Sandbox execution, parallel agents</td><td><span class="tool tool-n8n">n8n workflows</span></td></tr>
+        <tr><td>Batch/cheap processing</td><td><span class="tool tool-oll">Ollama (Llama 3)</span></td><td>Ollama (100% Free)</td><td>Zero-cost local processing, privacy</td><td><span class="tool tool-gem">Gemini Flash</span></td></tr>
+        <tr><td>Video generation</td><td>Veo3, Kling, Runway</td><td>Runway (Limited Free)</td><td>Specialized video AI</td><td>Sora (OpenAI)</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 1 — Head-to-Head Model Test</span><span class="bti">30 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <p class="en">Run the SAME prompt on 4 different tools. Score each on a grid.</p>
+      <pre>Analyze feasibility of a premium rotisserie chicken restaurant
+in a tourist-heavy area of Goa, India.
+Market size, competition, pricing, supply chain, seasonal impact.
+Budget: ₹45 lakhs. Target: 80 covers/day.
+Give specific numbers, not generalities.</pre>
+      <table>
+        <tr><th>Criteria (rate 1-10)</th><th><span class="tool tool-gpt">ChatGPT</span></th><th><span class="tool tool-gem">Gemini</span></th><th><span class="tool tool-cla">Claude</span></th><th><span class="tool tool-per">Perplexity</span></th></tr>
+        <tr><td>Specificity of numbers</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Local market knowledge</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Structure & readability</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Risk identification</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Actionability</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Sources/citations</td><td></td><td></td><td></td><td></td></tr>
+      </table>
+      <div class="tip en"><strong>Expected pattern:</strong> Perplexity wins on current data + sources. Claude wins on structure + writing. ChatGPT wins on balanced output. Gemini wins on Google-connected data. Fill in YOUR scores — build YOUR playbook.</div>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Exercise 2 — Multi-Model Research Pipeline (Full Build)</span><span class="bti">35 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4 class="en">Build This 4-Step Pipeline Using 4 Different Tools</h4>
+      <ol>
+        <li><strong><span class="tool tool-grk">Step 1: Grok</span></strong> — "Top 5 emerging island destinations being discussed in investment communities for luxury development 2025-2026" (leverages X/social intelligence)</li>
+        <li><strong><span class="tool tool-gem">Step 2: Gemini Deep Research</span></strong> — Take top 3 from Grok → "GDP, tourism arrivals, existing hotel inventory, foreign investment regs, European flight connectivity" (leverages Google search depth)</li>
+        <li><strong><span class="tool tool-cla">Step 3: Claude Opus</span></strong> — All data from Steps 1-2 → "Synthesize into comparative investment analysis. Rank by attractiveness. Use XML format." (leverages superior synthesis + writing)</li>
+        <li><strong><span class="tool tool-gpt">Step 4: ChatGPT Code Interpreter</span></strong> — Upload Claude output → "Create visual charts comparing key metrics" (leverages code execution for charts)</li>
+      </ol>
+      <p class="en">Execute this entire pipeline. Time yourself. Note where each model added value the others couldn't.</p>
+      <p class="hi">Poora pipeline execute karo. Time karo. Note karo kahan par kaunsa model aisi value add kar raha tha jo doosra nahi kar sakta tha.</p>
+    </div>
+  </div>
+
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise 3 — The LLM Council Concept</span><span class="bti">20 min</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <div class="ex en"><strong>Advanced Concept (from Andrej Karpathy, co-founder of OpenAI):</strong> Instead of trusting one model's bias, make multiple models DEBATE a problem. One model acts as "Chairman" and ranks responses anonymously. You get the best result without any single model's bias.</div>
+      <div class="ex hi"><strong>Advanced Concept (Andrej Karpathy se, OpenAI ke co-founder):</strong> Ek model ke bias pe trust karne ki jagah, multiple models ko ek problem pe DEBATE karao. Ek model "Chairman" banta hai aur anonymously responses rank karta hai. Best result milta hai bina kisi ek model ke bias ke.</div>
+      <h4>Build a Mini LLM Council</h4>
+      <ol>
+        <li>Pick a complex business decision: "Should we expand to Zanzibar or Mozambique?"</li>
+        <li>Ask <span class="tool tool-gpt">ChatGPT</span>, <span class="tool tool-cla">Claude</span>, <span class="tool tool-gem">Gemini</span> separately</li>
+        <li>Copy all 3 responses into <span class="tool tool-per">Perplexity</span>: "You are the chairman. Rank these 3 analyses. Which has the strongest reasoning? Which missed the most? Give your verdict."</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAYS 4-15 STRUCTURE ============ -->
+<!-- Due to file size, I'm creating the complete structure with key content for each day -->
+
+<!-- DAY 4 -->
+<section class="ds" id="d4">
+  <div class="dh"><div class="dn" style="color:var(--or)">04</div><div class="dm"><h2>Platform Deep Dives — Claude + ChatGPT</h2><div class="ti">2 hours · 100% hands-on</div></div></div>
+  <p class="di en">Master the two most powerful generative AI platforms. Claude's ecosystem (Projects, Artifacts, Skills, Memory, Extended Thinking, Claude Code) and ChatGPT's ecosystem (Custom GPTs, Code Interpreter, Canvas, DALL-E, Voice).</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Claude: Build 3 Projects with System Prompts</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude Projects</span> — The real power lies in the 'Center of Excellence' model. Create 3 Projects to act as departmental hubs:</p>
+    <ol class="en">
+      <li><strong>Business Development:</strong> Upload competitor reports, your company's USP docs, and pricing sheets. System Prompt: "You are the Head of Growth. Analyze every lead against our 'Ideal Customer Profile'. Output a custom pitch strategy."</li>
+      <li><strong>Communications:</strong> Upload past newsletters, blogs, and Slack transcripts. System Prompt: "You are our Chief Editor. Maintain our warm, authoritative tone. Ensure no post contains 'excited to announce' or 'game-changing'."</li>
+      <li><strong>Research:</strong> Upload industry PDFs. System Prompt: "You are a specialized librarian. Extract data, cite the page number, and flag any contradictory statements between documents."</li>
+    </ol>
+    <p class="hi"><strong>Claude Projects Breakdown:</strong></p>
+    <ol class="hi">
+      <li><strong>BizDev:</strong> Competitor reports aur pricing upload karo. System Prompt: "Tum Head of Growth ho. Lead ko ICP ke against analyze karo aur pitch banao."</li>
+      <li><strong>Comms:</strong> Blogs aur past transcripts upload karo. System Prompt: "Tum Chief Editor ho. Hamara authoritative tone maintain karo. Generic buzzwords avoid karo."</li>
+      <li><strong>Research:</strong> PDFs upload karo. System Prompt: "Tum specialized librarian ho. Data extract karo aur page numbers cite karo."</li>
+    </ol>
+    <div class="tip en"><strong>The Moat:</strong> By Day 15, your Claude Projects will contain 100+ documents. A new employee can 'chat' with your company's entire history. That is the definition of institutional intelligence.</div>
+    <div class="tip hi"><strong>Moat:</strong> Day 15 tak aapke projects mein 100+ docs honge. Naya employee company ki history se 'chat' kar sakta hai. Isse kehte hain institutional intelligence.</div>
+    </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Claude: Create 4 Artifact Types</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude Artifacts</span> — Build: (1) Interactive budget dashboard (React + Recharts) (2) CSV analysis tool (HTML) (3) Org chart (SVG) (4) Report template (Markdown). Iterate each at least twice.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">ChatGPT: Code Interpreter Deep Dive</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-gpt">ChatGPT Code Interpreter</span> — Upload a real dataset (your company expenses, competitor pricing). Ask: "Analyze this data. Show me trends, anomalies, and actionable insights. Create 3 different chart types." This is where ChatGPT genuinely outperforms Claude — it RUNS code.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">ChatGPT: Custom GPTs + DALL-E Workflow</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-gpt">ChatGPT</span> — Build a Custom GPT for your business. Then use DALL-E to generate brand visuals. Chain them: Custom GPT writes social media copy → DALL-E generates matching image → you deliver both.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Extended Thinking vs GPT Thinking Mode</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc"><p>Same complex decision on both. <span class="tool tool-cla">Claude Extended Thinking</span> vs <span class="tool tool-gpt">GPT-5.2 Thinking</span>. "Should we build 14 villas using prefab ($600K/villa, 4mo) or local materials ($450K/villa, 7mo)? Consider: total cost, timeline, quality risk, supply chain, insurance, resale." Compare depth and reasoning quality.</p></div></div>
+</section>
+
+<!-- DAY 5 -->
+<section class="ds" id="d5">
+  <div class="dh"><div class="dn" style="color:var(--ac)">05</div><div class="dm"><h2>Platform Deep Dives — Gemini, Perplexity, Copilot, Grok</h2><div class="ti">2 hours · 100% hands-on</div></div></div>
+  <p class="di en">The aggregators and specialists. Gemini Deep Research for exhaustive investigation. Perplexity Computer for agentic multi-step tasks. Copilot for enterprise integration. Grok for real-time social intelligence.</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Gemini Deep Research: 30-Page Investigation</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-gem">Gemini Deep Research</span> — This runs 20+ searches and synthesizes a comprehensive report. Test: "Research eco-tourism investment in island destinations. Top 5 emerging markets, average ROI, key risks, regulatory considerations, notable projects from past 3 years." Compare with a consulting firm's output.</p><div class="shape en"><strong>Real-world proof:</strong> A billionaire client hired a consulting firm for 30 days to do global trend research. The same person used Gemini Deep Research + Perplexity and found perspectives the consulting firm missed in 20 days — for free. The only edge the firm had was paywalled content. Your decision-making is on steroids when you use these tools daily.</div></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Perplexity Computer & OpenClaw: Full Agent Execution</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+      <p><span class="tool tool-per">Perplexity Computer</span> & <span class="tool tool-ocl">OpenClaw</span> — These aren't just search tools; they are 'Execution Sandboxes'. When you give a goal, they don't just find links; they write code, run it in a virtual machine, and verify the output.</p>
+      <h4 class="en">The Sponsor Research Pipeline (Step-by-Step)</h4>
+      <ol class="en">
+        <li><strong>Step 1 (OpenClaw):</strong> "I'm hosting a 30-founder padel event. Find me 50 potential sponsors in the Fintech and Luxury travel sectors in Mumbai. Find their Head of Marketing names and LinkedIn profiles."</li>
+        <li><strong>Step 2 (Execution):</strong> Watch the agent open 20+ tabs simultaneously. It scrapes LinkedIn (via official connectors), verifies the company revenue, and builds a CSV.</li>
+        <li><strong>Step 3 (Analysis):</strong> "Now, categorize them into Tiers. Tier 1 (>$100M rev), Tier 2 ($10M-$100M). Create a personalized outreach message for each tier referencing their recent funding round."</li>
+        <li><strong>Step 4 (Delivery):</strong> The agent produces a 100-page research report, ready for your sales team to act upon.</li>
+      </ol>
+      <p class="hi"><strong>Sponsor Research Pipeline:</strong></p>
+      <ol class="hi">
+        <li><strong>Step 1:</strong> Mumbai ke Fintech aur Luxury travel mein 50 sponsors dhundo. Marketing Heads ke LinkedIn profiles nikaalo.</li>
+        <li><strong>Step 2:</strong> Agent 20+ tabs ek saath kholega, revenue verify karega, aur CSV banayega.</li>
+        <li><strong>Step 3:</strong> Revenue ke hisaab se Tiering karo. Funding rounds reference karke personalized message likho.</li>
+        <li><strong>Step 4:</strong> Sales team ke liye 100-page ki research report ready.</li>
+      </ol>
+      <div class="shape en"><strong>Real-world proof:</strong> A billionaire client hired a consulting firm for 30 days to do global trend research. The same person used Gemini Deep Research + Perplexity and found perspectives the consulting firm missed in 20 days — for free. The only edge the firm had was paywalled content. Your decision-making is on steroids when you use these tools daily.</div>
+    </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Copilot: Enterprise Integration</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cop">Microsoft Copilot</span> — The distribution king. It's an LLM aggregator (uses Claude, GPT, and more inside). Test: Search your emails, summarize a document from OneDrive, create a PowerPoint from a Word doc. The moat here isn't intelligence — it's integration with every tool your company already uses.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Connectors: Augmenting AI with YOUR Data</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc"><p class="en"><span class="tool tool-per">Perplexity Connectors</span> — When you connect Apollo, YouTube Analytics, Shopify, PayPal to Perplexity, you create a combination that NO other person has. The LLM doesn't know what's behind your paywall accounts. When you connect those apps to the LLM, you create a unique competitive advantage.</p><p class="hi"><span class="tool tool-per">Perplexity Connectors</span> — Jab aap Apollo, YouTube Analytics, Shopify, PayPal ko Perplexity se connect karte ho, aap ek aisi combination banate ho jo KISI aur ke paas nahi hai. LLM ko nahi pata aapke paywall accounts ke peeche kya hai. Jab aap un apps ko LLM se connect karte ho, unique competitive advantage banta hai.</p>
+      <h4>Set Up At Least 3 Connectors</h4>
+      <ul><li>Google Drive / Notion — Claude or Perplexity can search your docs</li><li>YouTube Analytics — AI analyzes your channel performance</li><li>Any CRM / financial tool you use daily</li></ul></div></div>
+</section>
+
+<!-- DAY 6 -->
+<section class="ds" id="d6">
+  <div class="dh"><div class="dn" style="color:var(--yl)">06</div><div class="dm"><h2>S — SOP-Driven Organizations</h2><div class="ti">2 hours · SHAPE Framework Applied</div></div></div>
+  <p class="di en">The biggest reason 99% of companies will fail at agentic AI: they have no SOPs. An agent without documentation is like hiring an IIT graduate without onboarding material. Today you write the SOPs that make agents work.</p>
+  <p class="di hi">99% companies agentic AI mein fail kyun hongi: unke paas SOPs nahi hain. Bina documentation ke agent lena aisa hai jaise IIT graduate ko bina onboarding material ke hire karna. Aaj aap wo SOPs likhenge jo agents ko kaam karaayengi.</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build 3 Skills (Claude) + 3 SOPs (Notion)</span><span class="bti">45 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en">The biggest reason 99% of companies will fail at agentic AI: they have no SOPs. An agent without documentation is like hiring an IIT graduate without onboarding material. Today you write the 'Agent SOPs' — documentation designed for LLM logic, not just human reading.</p>
+    <p class="hi">99% companies agentic AI mein fail kyun hongi: unke paas SOPs nahi hain. Bina documentation ke agent hire karna galat hai. Aaj hum 'Agent SOPs' likhenge — jo LLM logic ke liye designed hain.</p>
+    
+    <h4 class="en">Building Your Skills & SOP Library</h4>
+    <p class="en">Build in PARALLEL: Claude Skills + Notion SOPs for the same workflows. This creates a 'Redundant Intelligence' system.</p>
+    
+    <div class="ex en"><strong>Skill 1: The LinkedIn Post Strategist</strong>
+    <p>System Prompt: Role (Content Strategist), Rules (Hook under 10 words, 150-200 words, no generic buzzwords, end with a provocative question). Trigger: "Write a post about [Topic]".</p></div>
+    
+    <div class="ex en"><strong>Skill 2: The Proposal Architect</strong>
+    <p>Connect Claude to your <span class="tool tool-not">Notion</span> SOP page. Structure: Exec Summary → Scope → Timeline → Budget table → Risk Matrix → Next Steps. Rule: "Tag every financial assumption with [AUDIT_REQUIRED]."</p></div>
+    
+    <div class="ex en"><strong>Skill 3: The Crisis Email Responder</strong>
+    <p>Max 150 words. Acknowledge the pain point first. Propose one immediate fix. Forbidden: "Hope this finds you well", "Per my last email". Mandatory: Personal sign-off.</p></div>
+
+    <p class="hi"><strong>Skills & SOP Library:</strong></p>
+    <ul class="hi">
+      <li><strong>LinkedIn Strategist:</strong> Hook 10 words se kam, provocative question se end karo.</li>
+      <li><strong>Proposal Architect:</strong> Notion se connect karo. Saari financial assumptions ko audit tag karo.</li>
+      <li><strong>Crisis Responder:</strong> Pain point pehle acknowledge karo. Ek immediate fix propose karo.</li>
+    </ul>
+
+    <div class="warn en"><strong>The Friction Rule:</strong> If your SOP has friction (unclear steps), your AI agent will hallucinate a solution. Clear SOP = Deterministic Agent. Vague SOP = Non-Deterministic Chaos.</div>
+    <div class="warn hi"><strong>Friction Rule:</strong> Agar SOP unclear hai, toh AI hallucinate karega. Clear SOP = Deterministic Agent. Vague SOP = Chaos.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Write SOPs for 3 Departments: Product, Sales, Marketing</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc"><p class="en"><span class="tool tool-any">Any LLM</span> + <span class="tool tool-not">Notion</span> — For each department, document: (1) Top 3 recurring tasks (2) Step-by-step process (3) Edge cases (what could go wrong) (4) Quality criteria (what "done well" looks like). This is the #1 thing that separates companies that can use agentic AI from those that can't.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Happy Path vs Edge Cases Exercise</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="warn en"><strong>Critical concept:</strong> AI always assumes the "happy path" — that everything goes as planned. Real business NEVER works that way. A smart SOP writer tells the AI agent: "If you see a blank field, flag it red. If 3 characters match, recommend Product A not Product B." Only a smart human can anticipate these edge cases.</div>
+    <div class="warn hi"><strong>Critical concept:</strong> AI hamesha "happy path" assume karta hai — ki sab planned ke hisaab se hoga. Real business mein aisa KABHI nahi hota. Ek smart SOP writer AI agent ko batata hai: "Agar blank field dikhe toh red flag kar. Agar 3 characters match karte hain toh Product A recommend kar, Product B nahi." Sirf ek smart human ye edge cases anticipate kar sakta hai.</div>
+    <p>Take your Supply Chain SOP. Add 5 "unhappy path" scenarios:</p>
+    <ol><li>Product ID doesn't match exactly (spelling variation)</li><li>Blank field in spreadsheet</li><li>Duplicate entry with different dates</li><li>Currency mismatch (USD vs EUR)</li><li>Supplier name changed since last order</li></ol>
+  </div></div>
+</section>
+
+<!-- DAY 7 -->
+<section class="ds" id="d7">
+  <div class="dh"><div class="dn" style="color:var(--rd)">07</div><div class="dm"><h2>H — Human in the Loop</h2><div class="ti">2 hours · The Most Important Day</div></div></div>
+  <p class="di en">This is the day that separates people who USE AI from people who are USED BY AI. The Human-in-the-Loop workflow: Think → Prompt → Build on top → Deliver. And the critical difference between deterministic and non-deterministic problems.</p>
+  <p class="di hi">Ye wo din hai jo un logon ko alag karta hai jo AI USE karte hain un logon se jinhe AI USE karta hai. Human-in-the-Loop workflow: Socho → Prompt karo → Upar build karo → Deliver karo. Aur deterministic aur non-deterministic problems ka critical difference.</p>
+
+  <div class="bk open"><div class="bh" onclick="tog(this)"><span class="bt t-th">Theory</span><span class="bn">Deterministic vs Non-Deterministic Problems</span><span class="bti">10 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="shape en"><strong>The Only Rule:</strong> AI can ONLY solve deterministic problems — where you can map input to output because all variables are visible. 1+1 is deterministic. Website analytics is deterministic. But "why are customers giving us 3-star reviews?" is NON-deterministic — you have no clue about the hidden variables (the guest's mood, the server's personal life, a broken AC unit).</div>
+    <div class="shape hi"><strong>Sirf Ek Rule:</strong> AI SIRF deterministic problems solve kar sakta hai — jahan input se output map ho sakta hai kyunki saare variables visible hain. 1+1 deterministic hai. Website analytics deterministic hai. But "customers 3-star reviews kyun de rahe hain?" NON-deterministic hai — hidden variables (guest ka mood, server ki life) ka koi clue nahi hai.</div>
+    <table>
+      <tr><th>Deterministic (AI CAN solve)</th><th>Free Tool to Use</th><th>Non-Deterministic (AI CANNOT solve)</th></tr>
+      <tr><td>Website scroll depth analysis</td><td>Gemini Free</td><td>Why customers are unhappy</td></tr>
+      <tr><td>Revenue calculation from data</td><td>ChatGPT Free</td><td>Why a specific employee quit</td></tr>
+      <tr><td>Pattern in bad reviews</td><td>Claude Free</td><td>Root cause behind the pattern</td></tr>
+      <tr><td>Shortlisting 10 worst reviews</td><td>Perplexity Free</td><td>Calling customers to understand real reasons</td></tr>
+      <tr><td>Menu item correlation</td><td>Any LLM</td><td>Duty manager's attitude causing complaints</td></tr>
+    </table>
+    <h4 class="en">The Restaurant Mystery: A Case Study</h4>
+    <p class="en">A restaurant has bad reviews. A poor prompter asks AI: "Read all reviews and analyze." Terrible approach — people never write the REAL reason for a bad review. They just say "bad food" and put 2 stars. AI can't extract groundbreaking insights from "bad food."</p>
+    <p class="hi">Ek restaurant ke bad reviews hain. Ek poor prompter AI ko bolta hai: "Saare reviews padho aur analyze karo." Terrible approach — log kabhi REAL reason nahi likhte bad review ka. AI "bad food" se groundbreaking insights nikaal nahi sakta.</p>
+    <p class="en"><strong>The Orchestrator's Path:</strong>
+    <ol class="en">
+      <li><strong>AI Step:</strong> Use <span class="tool tool-gpt">ChatGPT Code Interpreter</span> to shortlist reviews by category (food, ambiance, service).</li>
+      <li><strong>AI Step:</strong> Find the pattern. AI says: "90% of bad reviews occur on Friday/Saturday after 6pm."</li>
+      <li><strong>Human Step:</strong> Ask: "Who is the duty manager on Friday/Saturday evenings?" This requires intuition and experience.</li>
+      <li><strong>Human Step:</strong> Investigate the manager. Find they're overwhelmed. Solve the human problem.</li>
+    </ol></p>
+    <p class="hi"><strong>The Orchestrator's Path:</strong>
+    <ol class="hi">
+      <li><strong>AI Step:</strong> Reviews shortlist karo category-wise.</li>
+      <li><strong>AI Step:</strong> Pattern dhundo. AI batata hai: "90% bad reviews Friday/Saturday 6pm ke baad aate hain."</li>
+      <li><strong>Human Step:</strong> Poochho: "Duty manager kaun hai Friday/Saturday ko?" Ye intuition maangta hai.</li>
+      <li><strong>Human Step:</strong> Manager se baat karo. Human problem solve karo.</li>
+    </ol></p>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise: Classify 15 Problems as Deterministic vs Non-Deterministic</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-any">Any LLM</span> — For each, identify: Can AI solve it? What tool? Or does it need a human?</p>
+    <ol>
+      <li>Calculate profit margin from expense spreadsheet → <strong>Deterministic</strong> → <span class="tool tool-gpt">ChatGPT Code Interpreter</span></li>
+      <li>Why did our best client leave? → <strong>Non-deterministic</strong> → Human calls them</li>
+      <li>Find which product pages have highest bounce rate → <strong>Deterministic</strong> → <span class="tool tool-gem">Gemini + Analytics</span></li>
+      <li>Why does our team have low morale? → <strong>Non-deterministic</strong> → Human 1:1s</li>
+      <li>Correlate weather data with daily sales → <strong>Deterministic</strong> → <span class="tool tool-gpt">ChatGPT Code Interpreter</span></li>
+    </ol>
+    <p class="en">Add 10 more from YOUR business. This is the most valuable exercise in the entire course.</p>
+    <p class="hi">APNE business se 10 aur add karo. Ye poore course ka sabse valuable exercise hai.</p>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build the Full Human-in-the-Loop Pipeline</span><span class="bti">40 min</span><span class="btg">▼</span></div><div class="bc">
+    <pre>STEP 1: THINK (Human) 
+  → Identify the PROBLEM (not the symptom)
+  → Prioritize: is this the RIGHT problem to solve now?
+  → Classify: deterministic or non-deterministic?
+
+STEP 2: PROMPT (Human → AI)
+  → Give CONTEXT, not just instructions
+  → Use the right tool for the task type
+  → Include edge cases and constraints
+
+STEP 3: BUILD ON TOP (Human)
+  → AI output = BASELINE, never finish line
+  → Apply your expertise, judgment, taste
+  → This is the LAST MILE where value is created
+
+STEP 4: DELIVER (Human → Stakeholder)
+  → Quality check against SOP standards
+  → Human signs off before it goes external</pre>
+    <p class="en">Apply this pipeline to a REAL task from your work today. Document the entire process.</p>
+  </div></div>
+</section>
+
+<!-- DAY 8 -->
+<section class="ds" id="d8">
+  <div class="dh"><div class="dn" style="color:var(--pk)">08</div><div class="dm"><h2>A+P+E — Arbitrage, Product Moats & Staying Employable</h2><div class="ti">2 hours · Strategy + Practical</div></div></div>
+  <p class="di en">Three brutal truths: (1) Everything you learn today is outdated in 3 months. (2) Your product can be cloned overnight — only distribution + trust can't. (3) 20 years of experience can become 20 years of baggage. Today we address all three.</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-fw">Framework</span><span class="bn">Arbitrage: Tent vs House Learning</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="shape en"><strong>Microsoft executive quote:</strong> "15 years ago, learning was like building a house — you built it and lived there forever. TODAY, learning is like pitching a tent wherever you see space. You go in expecting to uproot it in a month and pitch it somewhere new."</div>
+    <div class="shape hi"><strong>Microsoft executive ka quote:</strong> "15 saal pehle seekhna aisa tha jaise ghar banana. AAJ seekhna aisa hai jaise tent lagana. Expectation ye hai ki ek mahine baad ukhad ke nayi jagah lagana padega."</div>
+    <p class="en"><strong>The Arbitrage Window:</strong> Everything you learn about AI today is outdated in 3 months. If you focus on 'tricks' (prompt engineering), you're building on sand. If you focus on 'logic' (SHAPE), you're building on rock. Your goal is to stay in the 'Arbitrage Gap' between what is possible and what your competitors are actually doing.</p>
+    <p class="hi">AI ke 'tricks' seekhne ki jagah 'logic' seekho. Aapka goal hai 'Arbitrage Gap' mein rehna — jo possible hai aur jo aapke competitors actually kar rahe hain, unke beech ka gap.</p>
+    <div class="warn en"><strong>The Moat Logic:</strong> Products are easy to clone. Distribution + Trust is the moat. If you build a $59/mo agent platform, someone will clone it for $19/mo tomorrow. But if you have 10,000 people who trust your expertise, they will buy from you regardless of the price. Distribution > Product.</div>
+    <div class="warn hi"><strong>Moat Logic:</strong> Products clone karna easy hai. Distribution + Trust hai asli moat. Agar aap $59/mo ka platform banaoge, kal koi $19/mo mein clone kar dega. Lekin agar 10,000 log aap pe trust karte hain, toh wo aapse hi kharidenge.</div>
+    <div class="tip en"><strong>Employment Crisis 2030:</strong> The rate at which AI is getting smarter is linear. The rate at which humans are getting dumber (by relying on raw AI output) is exponential. The winners will be those with high 'Taste' and high 'Judgment'. AI will reach AGI; will you reach 'Human Intelligence' first?</div>
+    <div class="tip hi"><strong>Employment Crisis:</strong> Winners wo honge jinke paas 'Taste' aur 'Judgment' hoga. AI toh AGI tak pahunch jayega; kya aap pehle 'Human Intelligence' tak pahunchenge?</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-fw">Framework</span><span class="bn">Product ≠ Moat. Distribution + Trust = Moat.</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en">I can clone Instagram in a weekend using AI coding tools. But I can't get users. I can't get trust. I can't get distribution. AI influencers can capture attention but not RESPECT — and attention is cheap, only respect gives you high distribution and high trust.</p>
+    <p class="en"><strong>Copilot's moat:</strong> Not intelligence. Distribution. Every enterprise in the world already has Microsoft. Copilot just rides on that legacy. Anthropic and OpenAI struggle to penetrate those same servers. That's why Copilot became an LLM aggregator — it uses Claude AND GPT inside it.</p>
+    <div class="warn en"><strong>SaaS is NOT dead. It's getting REDEFINED.</strong> Don't confuse redefinition with elimination. Jobs aren't going away — they're being redefined. Pricing models are shifting from subscription to credit-based. Output-driven is becoming outcome-driven. But calling it "dead" is just clickbait.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Exercise: Map Your Moats</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-cla">Claude</span> + Paper — List: (1) Your distribution channels (2) Your trust signals (3) Your SOPs that no competitor has (4) Skills that AI can't replicate (5) Relationships that took years to build. THIS is your real competitive advantage — not any AI tool.</p>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-fw">Framework</span><span class="bn">Staying Employable: Don't Get Dumber as AI Gets Smarter</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="warn en"><strong>The crisis:</strong> By 2030, the average human may be dumber than the average AI tool — not because AI reached AGI, but because humans stopped building on top of AI output. The rate at which AI is getting smarter is NOT that high. But the rate at which humans are getting dumber is getting FASTER than ever.</div>
+    <div class="warn hi"><strong>Crisis:</strong> 2030 tak average human average AI tool se dumber ho sakta hai — isliye nahi ki AI ne AGI achieve kar liya, balki isliye ki humans ne AI output ke upar build karna band kar diya. AI ke smart hone ki rate itni HIGH nahi hai. But humans ke dumb hone ki rate FASTER than ever ho rahi hai.</div>
+    <p class="en"><strong>The future belongs to those with:</strong> Good health, great taste, strong judgment, high pattern-finding skills, and the vocabulary to describe those patterns.</p>
+  </div></div>
+</section>
+
+<!-- DAY 9 -->
+<section class="ds" id="d9">
+  <div class="dh"><div class="dn" style="color:var(--pr)">09</div><div class="dm"><h2>Agent Architecture & First Build</h2><div class="ti">2 hours · 100% hands-on building</div></div></div>
+  <p class="di en">Every AI agent needs exactly 3 things: (1) LLM = the brain, (2) Memory = context, SOPs, knowledge base, (3) Tools = connectors, APIs, actions. If someone shows you a chatbot and calls it an "agent" — ask if it has all three. If not, you're being sold a smarter chatbot.</p>
+
+  <div class="bk open"><div class="bh" onclick="tog(this)"><span class="bt t-th">Theory</span><span class="bn">Agent = LLM + Memory + Tools</span><span class="bti">10 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en">An agent is more than a prompt. It is a system of three components working in harmony. If one is missing, it is just a chatbot.</p>
+    <table>
+      <tr><th>Component</th><th>What It Is</th><th>Free Platform</th><th>Platform Terms</th></tr>
+      <tr><td><strong>LLM (Brain)</strong></td><td>The thinking engine. Decides which tool to call based on the goal.</td><td>ChatGPT/Claude Free</td><td>GPT-5.4, Claude Sonnet, Gemini</td></tr>
+      <tr><td><strong>Memory (Context)</strong></td><td>Your SOPs, past data, and 'long-term' memory of the company.</td><td>Notion Free tier</td><td>Claude Projects, Notion, Skills</td></tr>
+      <tr><td><strong>Tools (Actions)</strong></td><td>Connectors that allow the brain to interact with the world (Email, CRM, Search).</td><td>n8n Self-hosted</td><td>Connectors (Perplexity), Modules (Make), Nodes (n8n)</td></tr>
+    </table>
+    <h4 class="en">Architecture in Action: The Research Agent</h4>
+    <ol class="en">
+      <li><strong>The Trigger:</strong> Monday 9am.</li>
+      <li><strong>The Brain (LLM):</strong> "Research competitors' weekly blog posts."</li>
+      <li><strong>The Memory:</strong> Accesses 'Competitor List' from <span class="tool tool-not">Notion</span>.</li>
+      <li><strong>The Tool:</strong> Uses <span class="tool tool-per">Perplexity</span> to scrape the blogs.</li>
+      <li><strong>The Brain:</strong> Summarizes findings and emails the report to the team.</li>
+    </ol>
+    <p class="hi"><strong>Research Agent Workflow:</strong></p>
+    <ol class="hi">
+      <li><strong>Trigger:</strong> Monday 9am.</li>
+      <li><strong>Brain:</strong> "Competitors ke blogs research karo."</li>
+      <li><strong>Memory:</strong> Notion se list nikaalta hai.</li>
+      <li><strong>Tool:</strong> Perplexity use karke scrape karta hai.</li>
+      <li><strong>Brain:</strong> Report summarize karke email karta hai.</li>
+    </ol>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build Agent 1: Research Agent (Perplexity Computer)</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-per">Perplexity Computer</span> — Watch it deploy sub-agents, run parallel tasks, create files:</p>
+    <pre>"Research the restaurant scene in Assagao, North Goa. Find:
+- Top 10 restaurants by reputation with Google ratings
+- Price range, cuisine type, key differentiator
+- Gap analysis: what's missing from the market?
+Create a structured report with tables."</pre>
+    <p class="en">Observe: It loads Skills → creates a TODO list → spawns sub-agents → runs parallel research → compiles everything. This IS agentic AI in action.</p>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build Agent 2: Local Privacy Agent (Ollama)</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-oll">Ollama</span> — Run a local Llama 3 instance. Setup a private document analyzer. This ensures zero data leakage for sensitive company files. Perfect for analyzing payroll, legal contracts, or trade secrets without sending data to the cloud.</p>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build Agent 3: Lead Classification Pipeline (n8n)</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-n8n">n8n</span> + <span class="tool tool-cla">Claude Haiku API</span> (cheapest for classification):</p>
+    <pre>TRIGGER: New form submission (webhook)
+  → NODE 1: Claude Haiku classifies lead (HIGH/MED/LOW)
+  → NODE 2: IF HIGH → Slack alert to sales team
+  → NODE 3: IF MED → Add to CRM with follow-up date  
+  → NODE 4: IF LOW → Email nurture sequence
+  → NODE 5: Log all results to Google Sheets</pre>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Build Agent 3: Multi-Agent Simulation (Claude)</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-cla">Claude</span> — Simulate 4 agents in one conversation:</p>
+    <pre>"Simulate a multi-agent system. Play 4 roles sequentially:
+
+AGENT 1 [RESEARCHER]: Search luxury hospitality trends. Output: findings.
+AGENT 2 [ANALYST]: Take findings. Rank top 3 trends for boutique resorts.
+AGENT 3 [WRITER]: Produce 1-page investor briefing.  
+AGENT 4 [QA]: Review for accuracy, tone, gaps. Output: revised version.
+
+Execute each. Clearly label role switches."</pre>
+  </div></div>
+</section>
+
+<!-- DAY 10 -->
+<section class="ds" id="d10">
+  <div class="dh"><div class="dn" style="color:var(--gr)">10</div><div class="dm"><h2>Multi-Agent Systems & LLM Council</h2><div class="ti">2 hours · Advanced Agent Patterns</div></div></div>
+  <p class="di en">Parallel execution, quality-gated model routing, the LLM Council concept, and API fundamentals. This is where you go from "I use AI" to "I orchestrate AI systems."</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">API Playground: Build It in Claude Artifacts</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude Artifacts</span> — Build a React app that calls the Anthropic API. System prompt input, model selector (Opus/Sonnet/Haiku), temperature slider, response display. Make REAL API calls.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Tool Use / Function Calling Demo</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude API</span> — Build an artifact with 3 mock tools (weather, shipping calculator, competitor search). Watch Claude decide WHICH tools to call based on your question. This is the foundation of agentic AI.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Quality-Gated Model Routing</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p>Build a fallback chain: <span class="tool tool-cla">Haiku</span> (fast/cheap) → if quality &lt; 7 → <span class="tool tool-cla">Sonnet</span> → if still &lt; 7 → <span class="tool tool-cla">Opus</span> → if still fails → human review. This is how production systems maintain quality while controlling costs.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Multi-Agent Systems & OpenClaw Orchestration</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p>Use <span class="tool tool-ocl">OpenClaw</span> to orchestrate multiple agents. Parallel execution, quality-gated routing, and cross-channel deployment (Slack, WhatsApp, Email). This is how you build a production-grade AI operating system.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">LLM Council: Full Implementation</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">The LLM Council: Decision Making v2.0</h4>
+    <p class="en">A single model is biased. A council is robust. You don't ask one expert; you ask a board of directors and let them debate.</p>
+    <ol class="en">
+      <li><strong>The Dilemma:</strong> "Should we invest ₹50 lakhs in a new cloud kitchen or a physical restaurant in Goa?"</li>
+      <li><strong>Agent 1 (Financial Analyst):</strong> Run numbers through <span class="tool tool-gpt">ChatGPT</span>.</li>
+      <li><strong>Agent 2 (Brand Strategist):</strong> Run vision through <span class="tool tool-cla">Claude</span>.</li>
+      <li><strong>Agent 3 (Local Market Research):</strong> Run current trends through <span class="tool tool-per">Perplexity</span>.</li>
+      <li><strong>The Chairman:</strong> Paste all 3 outputs into a fresh <span class="tool tool-cla">Claude (Thinking Mode)</span> session. "Identify contradictions, synthesize the strongest argument, and give a final recommendation."</li>
+    </ol>
+    <p class="hi"><strong>LLM Council Strategy:</strong></p>
+    <ol class="hi">
+      <li><strong>Dilemma:</strong> Naya cloud kitchen ya physical restaurant?</li>
+      <li><strong>Agent 1 (Financial):</strong> Numbers ChatGPT pe chalao.</li>
+      <li><strong>Agent 2 (Brand):</strong> Vision Claude pe chalao.</li>
+      <li><strong>Agent 3 (Market):</strong> Perplexity se trends nikaalo.</li>
+      <li><strong>Chairman:</strong> Teeno results Claude (Thinking) mein dalo aur contradictions identify karke recommendation lo.</li>
+    </ol>
+    <div class="tip en"><strong>Orchestration Moat:</strong> By using <span class="tool tool-ocl">OpenClaw</span>, you can automate this council to run weekly. It becomes a 'Pulse Check' for your entire business.</div>
+    <div class="tip hi"><strong>Moat:</strong> <span class="tool tool-ocl">OpenClaw</span> use karke aap is council ko weekly automate kar sakte ho. Ye aapke business ka 'Pulse Check' ban jayega.</div>
+  </div></div>
+</section>
+
+<!-- DAYS 11-14 (Condensed for file size — full content in each block) -->
+<section class="ds" id="d11">
+  <div class="dh"><div class="dn" style="color:var(--bl)">11</div><div class="dm"><h2>Sales & Outreach Pipelines</h2><div class="ti">2 hours · The Demo That Blew Minds</div></div></div>
+  <p class="di en">Perplexity finds customers → Apollo provides contact details → AI writes custom proposals → Gmail sends them. Your first mile (lead generation) is fully AI-powered. Your last mile (closing) is fully human.</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Full Sales Pipeline: Sponsor Research (Live Demo Recreation)</span><span class="bti">45 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">The 130-Page Sponsor Report (Ansh Mehra Demo)</h4>
+    <p class="en">Recreate the workflow that turns one goal into a 130-page strategic asset. This is the difference between a 'pitch' and a 'partnership proposal'.</p>
+    <ol class="en">
+      <li><strong>The Strategy (Claude):</strong> "You are a sponsorship director. I am hosting a high-net-worth event. Find the top 38 brands that align with [Audience]. Create a custom integration package for each (naming rights, lounge branding, VIP gifts)."</li>
+      <li><strong>The Research (OpenClaw):</strong> Feed the 38 brands into <span class="tool tool-ocl">OpenClaw</span>. It finds their current marketing campaigns, recent funding rounds, and Head of Sponsorship names.</li>
+      <li><strong>The Synthesis (Perplexity):</strong> "Generate objection handling scripts for each brand. Why would a car brand say NO to a fitness event? How do we flip that?"</li>
+      <li><strong>The Artifact (Claude):</strong> Compile all 130 pages into a structured markdown report. Add a React-based sponsorship ROI calculator as an Artifact.</li>
+    </ol>
+    <p class="hi"><strong>130-Page Report Workflow:</strong></p>
+    <ol class="hi">
+      <li><strong>Strategy:</strong> 38 brands find karo aur har brand ke liye custom integration package design karo.</li>
+      <li><strong>Research:</strong> OpenClaw use karke har brand ki recent campaigns aur POC names dhundo.</li>
+      <li><strong>Synthesis:</strong> Perplexity se objection handling scripts nikaalo (e.g., Car brand fitness event ko 'no' kyun bolega?).</li>
+      <li><strong>Artifact:</strong> Poori report markdown mein compile karo aur Artifacts se ROI calculator banao.</li>
+    </ol>
+    <div class="tip en"><strong>The Result:</strong> You're not just sending an email. You're sending a 'Strategic Document' that shows you've done 40 hours of work in 40 minutes. That is how you win high-ticket sponsors.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Apollo + Perplexity + Gamma Pipeline</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p><span class="tool tool-per">Perplexity</span> finds leads → Apollo (connected) provides emails/phones → <span class="tool tool-any">Gamma</span> creates custom proposals → Gmail sends. Build this for YOUR business.</p>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Voice AI: Customer Feedback Collection</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en"><strong>Bolna</strong> (Indian SIMs) or <strong>Vapi</strong> (US numbers) or <strong>ElevenLabs</strong> (voice chatbot). Use case: After a workshop, AI calls 100 attendees for feedback. After a 2-star review, AI auto-calls the customer. Human reads the transcript and takes action.</p>
+    <div class="warn en"><strong>Regulation coming:</strong> Expect caller tunes like "This is an AI call" similar to "This call is being recorded." Use this arbitrage window wisely but ethically.</div>
+  </div></div>
+</section>
+
+<section class="ds" id="d12">
+  <div class="dh"><div class="dn" style="color:var(--or)">12</div><div class="dm"><h2>Marketing & Content Production</h2><div class="ti">2 hours · Full Content Pipeline</div></div></div>
+  <p class="di en">Topic selection and scripting matter MORE than visuals. A human-in-the-loop team that understands topic selection + uses AI for production will crush teams that just generate pretty images.</p>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Weekly Content Production Pipeline</span><span class="bti">45 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">The Weekly Content Production Engine</h4>
+    <p class="en">Consistency is the result of systems, not motivation. Use this multi-tool pipeline to produce 5 high-quality pieces of content in under 45 minutes.</p>
+    <ol class="en">
+      <li><strong>Step 1 (Perplexity):</strong> "What are the top 5 trending news items in [Industry] this week? Focus on controversial or counter-intuitive updates."</li>
+      <li><strong>Step 2 (Claude):</strong> "Take these 5 news items. Generate 3 LinkedIn hooks for each. Use the 'Pattern Interrupt' style for 2 and 'Data-Driven' for 1."</li>
+      <li><strong>Step 3 (Claude Skills):</strong> Use your 'LinkedIn Post Strategist' Skill from Day 6 to expand the best hook into a full post.</li>
+      <li><strong>Step 4 (ChatGPT + DALL-E):</strong> "Create a high-contrast, professional 16:9 visual for this post. Subject: [Main Topic]. Style: Minimalist, tech-forward, corporate dark theme."</li>
+      <li><strong>Step 5 (Human):</strong> Spend 5 minutes adding a 'Personal Lesson' to each post. This is your Last Mile.</li>
+    </ol>
+    <p class="hi"><strong>Weekly Content Engine:</strong></p>
+    <ol class="hi">
+      <li><strong>Step 1:</strong> Is hafte ki top 5 trending news dhundo jo counter-intuitive hon.</li>
+      <li><strong>Step 2:</strong> Har news item ke liye 3 hooks banao (Pattern Interrupt style).</li>
+      <li><strong>Step 3:</strong> Apne LinkedIn Skill se full post likho.</li>
+      <li><strong>Step 4:</strong> ChatGPT se professional visual generate karo.</li>
+      <li><strong>Step 5:</strong> 'Personal Lesson' add karo. Ye aapka Last Mile hai.</li>
+    </ol>
+    <div class="tip en"><strong>The Strategy Moat:</strong> Most people use AI to generate the *topic*. Smart orchestrators use Perplexity to find the *truth*, Claude to find the *angle*, and humans to provide the *judgment*.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Thumbnail Workflow: Agentic vs Tool Approach</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en"><strong>Tool approach (what 95% do):</strong> Go to Gemini, generate one thumbnail at a time. 6 months later, all 5 channels' thumbnails look the same — because everyone hired the same "employee."</p>
+    <p class="en"><strong>Agentic approach:</strong> Use <strong>Freepik</strong> or <strong>Hix Field</strong> workflow: input idea → 4 different variations → sub-branches with different character expressions → landscape conversions. AI gives you the BASELINE. You build the LAST MILE (contrast, legibility, text quality).</p>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Video Production with Veo3 / Runway / Kling</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc"><p>Create a 15-second product video. Compare: Veo3 (Google), Runway Gen-3, Kling 2.0. Each has strengths — Veo3 for realism, Runway for cinematic, Kling for affordability. Use for marketing videos, NEVER as final creative without human polish.</p></div></div>
+</section>
+
+<section class="ds" id="d13">
+  <div class="dh"><div class="dn" style="color:var(--ac)">13</div><div class="dm"><h2>Finance, Product & API Mastery</h2><div class="ti">2 hours · Advanced Applications</div></div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Financial Analysis: DCF Model + Reconciliation</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">Financial Analysis & DCF Modeling</h4>
+    <p class="en">AI is currently ~80% accurate in complex financial modeling. This means it's a perfect 'First Draft' tool but a dangerous 'Final Decision' tool. Use it to build the structure, not sign the check.</p>
+    <div class="ex en"><strong>Workflow:</strong> Upload your P&L or a project's cost sheet. Ask <span class="tool tool-gpt">ChatGPT Code Interpreter</span>: "Calculate the IRR and DCF for this project over 10 years. Show the Python formulas used. Flag any outlier costs that exceed 15% of total budget."</div>
+    <p class="hi"><strong>Workflow:</strong> P&L ya cost sheet upload karo. ChatGPT se IRR aur DCF calculate karao. Python formulas check karo aur 15% se zyaada wale outlier costs flag karo.</p>
+    
+    <h4 class="en">Product Prototyping: Idea to MVP in 30 Min</h4>
+    <p class="en">The gap between 'Idea' and 'Interface' has disappeared. Use <strong>Claude Artifacts</strong> to build functional tools before you hire a developer.</p>
+    <ol class="en">
+      <li><strong>Research:</strong> Use Perplexity to find the 3 most common user complaints in your niche.</li>
+      <li><strong>Logic:</strong> Ask Claude to define the 'Core User Flow' for a tool that solves those 3 complaints.</li>
+      <li><strong>Prototype:</strong> Say: "Build an interactive React dashboard for this tool as an Artifact. Include sample data and working buttons."</li>
+    </ol>
+    <p class="hi"><strong>Product Prototyping:</strong></p>
+    <ol class="hi">
+      <li><strong>Research:</strong> Perplexity se 3 common user complaints dhundo.</li>
+      <li><strong>Logic:</strong> Claude se 'Core User Flow' define karao.</li>
+      <li><strong>Prototype:</strong> "Is tool ka interactive React dashboard Artifact mein banao" - developers hire karne se pehle.</li>
+    </ol>
+    <div class="warn en"><strong>Vibe Coding vs Programming:</strong> AI can 'Code' (syntax), but only you can 'Program' (architecture). Document every component AI builds, otherwise you're building a 'Technical Debt' time bomb.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Structured Outputs: JSON Extraction Pipeline</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude API</span> — Build an artifact: paste a job description → extract structured JSON (title, company, salary, skills, remote policy). Test with 5 different JDs. Check consistency.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Product Prototyping: From Idea to MVP</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <p class="en">Product teams use AI for: (1) <span class="tool tool-per">Perplexity</span> for competitor research (2) <span class="tool tool-gpt">ChatGPT</span> for user story generation (3) <span class="tool tool-cla">Claude/v0/Bolt</span> for UI prototyping (4) <span class="tool tool-cla">Claude Code</span> for boilerplate code.</p>
+    <div class="warn en"><strong>Coding vs Programming:</strong> AI can CODE (translate thought to machine language, 100x better than you). But only humans can PROGRAM (identify variables, define functions, architect systems). Vibe coding can build an MVP. But when Claude's server goes down, a vibe coder would be vibe-coding the fix. Document EVERY component even if AI built it.</div>
+  </div></div>
+</section>
+
+<section class="ds" id="d14">
+  <div class="dh"><div class="dn" style="color:var(--yl)">14</div><div class="dm"><h2>Quality, Cost & Evaluation</h2><div class="ti">2 hours · Production-Grade Practices</div></div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Prompt Versioning Registry</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">The Prompt Registry: Institutional Memory</h4>
+    <p class="en">If your best prompter leaves the company, does their intelligence leave with them? A Prompt Registry ensures that high-quality outputs are repeatable across the entire organization.</p>
+    <p class="hi">Agar aapka best prompter company chhod deta hai, toh kya unki intelligence bhi chali jaati hai? Prompt Registry ensures karti hai ki high-quality outputs repeatable hon.</p>
+    <table>
+      <tr><th>Prompt ID</th><th>Version</th><th>Task</th><th>Winning Model</th><th>Quality (1-10)</th></tr>
+      <tr><td>BD-PROP-01</td><td>v1.2</td><td>Proposal Gen</td><td>Claude Sonnet</td><td>9.2</td></tr>
+      <tr><td>MKT-LINK-04</td><td>v2.1</td><td>LinkedIn Hooks</td><td>Claude Haiku</td><td>8.5</td></tr>
+      <tr><td>FIN-DCF-02</td><td>v1.0</td><td>DCF Model</td><td>GPT-5.4</td><td>8.0</td></tr>
+    </table>
+    
+    <h4 class="en">Orchestrator's Cost Optimization Formula</h4>
+    <p class="en">"If (Haiku + 3 Examples) >= 80% of Opus quality, USE HAIKU." Save your expensive tokens (Opus/GPT-5) for strategic, high-stakes work. Use 'Flash' models for 90% of routine classifications.</p>
+    <pre>Approximate Pricing (per 1M tokens):
+- Opus: $15 Input | $75 Output (Strategic)
+- Sonnet: $3 Input | $15 Output (Versatile)
+- Haiku / Flash: $0.20 - $0.80 (Scale)
+- GPT-5.4: $5 Input | $15 Output (Balanced)</pre>
+    <p class="hi"><strong>Cost Optimization:</strong> Agar Haiku + 3 examples Opus ki 80% quality de rahe hain, toh HAIKU use karo. Expensive tokens sirf strategic kaam ke liye bacha ke rakho.</p>
+    <div class="warn en"><strong>CRITICAL Security:</strong> Settings → Data Controls → Turn OFF "Improve the model for everyone". This is the only way to prevent your proprietary data from becoming part of the public training set.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Build an Eval Framework (Artifact)</span><span class="bti">25 min</span><span class="btg">▼</span></div><div class="bc"><p><span class="tool tool-cla">Claude Artifacts</span> — Build a React eval tool: two outputs side-by-side, rubric (Accuracy, Completeness, Tone, Structure, Actionability, Conciseness — each 1-5), auto-calculate winner, export results.</p></div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pr">Practical</span><span class="bn">Cost Optimization Drill</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc">
+    <pre>Approximate pricing (per 1M tokens):
+Opus:   Input $15  | Output $75
+Sonnet: Input $3   | Output $15  
+Haiku:  Input $0.80| Output $4
+GPT-5.4: Input $5  | Output $15
+Gemini Flash: Input $0.15 | Output $0.60</pre>
+    <p class="en">Run your Proposal Skill on Opus, Sonnet, Haiku, GPT-5.4. Compare quality vs cost. Can you rewrite the prompt to get Sonnet-quality from Haiku? (Hint: more examples, explicit format).</p>
+    <div class="tip en"><strong>Orchestrator's Formula:</strong> If Haiku + better prompt ≥ 80% of Opus quality at 10% cost → use Haiku. Reserve Opus for investor-facing, legal, strategic work.</div>
+  </div></div>
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-bn">Bonus</span><span class="bn">Security: Data Controls & Privacy</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="warn en"><strong>CRITICAL:</strong> Go to your AI tool settings → Data Controls → switch OFF "Improve the model for everyone." Even if you can't afford the enterprise plan, at least do this. Otherwise everything you type gets used for training. Use enterprise plans for business-critical data. Fun prompt: Ask your AI "Highlight my deepest insecurities and flaws" — you'll be shocked how much it knows about you.</div>
+  </div></div>
+</section>
+
+<!-- DAY 15: CAPSTONE -->
+<section class="ds" id="d15">
+  <div class="dh"><div class="dn" style="color:var(--rd)">15</div><div class="dm"><h2>Capstone: Build Your AI Operating System</h2><div class="ti">2 hours · Everything Comes Together</div></div></div>
+  <p class="di en">Everything culminates here. Audit your workflows, build missing pieces, connect everything, and create a 30-day improvement plan. Plus: the AI Champions model for organizations.</p>
+
+  <div class="bk open"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Phase 1: Audit Your Top 10 Tasks (20 min)</span><span class="bti">20 min</span><span class="btg">▼</span></div><div class="bc">
+    <table>
+      <tr><th>Task</th><th>AI Type(s)</th><th>Best Tool + Model</th><th>Skill/SOP Exists?</th><th>Automation Level</th></tr>
+      <tr><td>Client proposals</td><td>Gen + Rule</td><td>Claude Sonnet + Project</td><td>Yes (Day 6)</td><td>Semi-auto</td></tr>
+      <tr><td>Market research</td><td>Agentic + Gen</td><td>Perplexity Computer</td><td>Needs SOP</td><td>Agent-assisted</td></tr>
+      <tr><td>Data analysis</td><td>Predictive</td><td>ChatGPT Code Interpreter</td><td>No</td><td>Manual + AI</td></tr>
+      <tr><td>[YOUR TASKS]</td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Phase 2: Build Missing Skills + SOPs (40 min)</span><span class="bti">40 min</span><span class="btg">▼</span></div><div class="bc"><p>From your audit, build 2-3 new Skills (Claude Projects) + SOPs (Notion). Focus on: Market Research Brief Skill, Weekly Status Report Skill, Presentation Outline Skill.</p></div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Phase 3: Your AI Operating System Architecture (30 min)</span><span class="bti">30 min</span><span class="btg">▼</span></div><div class="bc">
+    <pre>┌─────────────────────────────────────────────────────┐
+│             YOUR AI OPERATING SYSTEM                  │
+├─────────────────────────────────────────────────────┤
+│ CONTEXT CONTAINERS (by domain)                        │
+│ ├── Claude Projects (long-form, writing, analysis)    │
+│ ├── ChatGPT Custom GPTs (data, images, code)          │
+│ ├── Perplexity Spaces (research, agents)              │
+│ ├── OpenClaw (autonomous agents, multi-channel)       │
+│ └── Notion (SOPs, documentation, knowledge base)      │
+│                                                       │
+│ SKILLS & SOPs (auto-loading instructions)             │
+│ ├── LinkedIn Writer  ├── Proposal Generator           │
+│ ├── Email Responder  ├── Research Brief               │
+│ └── Status Report    └── [YOUR CUSTOM SKILLS]         │
+│                                                       │
+│ MODEL ROUTING (right tool, right task)                │
+│ ├── Research → Perplexity / Gemini Deep Research      │
+│ ├── Writing → Claude Sonnet/Opus                      │
+│ ├── Data → ChatGPT Code Interpreter                   │
+│ ├── Images → DALL-E / Midjourney / Ideogram           │
+│ ├── Quick tasks → Gemini Flash / Haiku                │
+│ ├── Enterprise → Copilot                              │
+│ ├── Social Intel → Grok                               │
+│ └── Privacy → Ollama (local models)                   │
+│                                                       │
+│ AGENT WORKFLOWS (automated pipelines)                 │
+│ ├── Lead Gen Pipeline (Perplexity + Apollo)           │
+│ ├── Content Production (multi-tool)                   │
+│ ├── Client Onboarding (n8n + Claude)                  │
+│ └── Financial Analysis (Claude + ChatGPT)             │
+│                                                       │
+│ CONNECTORS (live data)                                │
+│ ├── Google Drive  ├── YouTube Analytics               │
+│ ├── Notion        ├── Slack                           │
+│ └── CRM           └── [YOUR TOOLS]                    │
+│                                                       │
+│ QUALITY LAYER                                         │
+│ ├── Prompt Version Registry (Notion)                  │
+│ ├── Eval Framework (Claude Artifact)                  │
+│ └── Cost Tracking per model tier                      │
+└─────────────────────────────────────────────────────┘</pre>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-fw">Framework</span><span class="bn">The AI Champions Model (For Organizations)</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <div class="shape en"><strong>For large organizations (100+ people):</strong> Don't buy 500 subscriptions. Identify 1-2 AI Champions per department. Give THEM monthly plans on LLM aggregators. Let them discover 2-3 use cases. Create a Center of Excellence. Don't commit to annual plans or single LLMs. Don't hire a "Chief AI Officer with 10 years experience" — the subject is 100 days old. Upskill your CURRENT people.</div>
+    <div class="shape hi"><strong>Bade organizations ke liye (100+ log):</strong> 500 subscriptions mat kharido. Har department mein 1-2 AI Champions identify karo. UNKO monthly plans do LLM aggregators pe. Unhe 2-3 use cases discover karne do. Center of Excellence banao. Annual plans ya single LLMs pe commit mat karo. "10 saal experience wala Chief AI Officer" mat hire karo — subject hi 100 din purana hai. Apne CURRENT logon ko upskill karo.</div>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-pj">Project</span><span class="bn">Phase 4: Your 30-Day Improvement Plan</span><span class="bti">15 min</span><span class="btg">▼</span></div><div class="bc">
+    <h4 class="en">Building Your 30-Day AI Roadmap</h4>
+    <p class="en">Graduation is not the end; it's the removal of inertia. Your goal for the next 30 days is to turn these 15 lessons into invisible habits.</p>
+    <p class="hi">Graduation end nahi hai; ye bas inertia hatana hai. Agle 30 din ka goal hai in lessons ko invisible habits banana.</p>
+    <table>
+      <tr><th>Week</th><th>Focus</th><th>Tools</th><th>Deliverable</th></tr>
+      <tr><td>Week 1</td><td>Use Skills daily, log every miss</td><td>Claude + Notion</td><td>Updated Skills v1.1</td></tr>
+      <tr><td>Week 2</td><td>Build 2 more Skills for remaining tasks</td><td>Claude + Perplexity</td><td>5-6 total Skills</td></tr>
+      <tr><td>Week 3</td><td>Automate 1 full workflow end-to-end</td><td>n8n + API</td><td>Working automation</td></tr>
+      <tr><td>Week 4</td><td>A/B test top 3 prompts, optimize costs</td><td>Eval framework</td><td>Optimized registry</td></tr>
+    </table>
+    
+    <h4 class="en">The AI Champions Model (For Organizations)</h4>
+    <p class="en">Don't buy 500 subscriptions. Identify 1-2 'AI Champions' per department. Give THEM monthly plans on LLM aggregators. Let them discover 3 use cases. Then, let THEM upskill their teams. This is how you drive bottom-up transformation.</p>
+    <p class="hi">500 subscriptions mat kharido. Har department mein 1-2 'AI Champions' dhoondo. Unhe monthly plans do aur 3 use cases discover karne do. Phir wo apni teams ko upskill karenge.</p>
+    
+    <div class="ex en"><strong>Final Graduation Checklist:</strong>
+    <ul class="cl">
+      <li>Explain SHAPE to a 10-year-old.</li>
+      <li>Classify any task into the 4 AI types in 15 seconds.</li>
+      <li>Have a Prompt Registry with at least 5 'v1.1' entries.</li>
+      <li>Build a multi-agent council for your biggest business decision.</li>
+      <li>Turn off data training in every single tool.</li>
+    </ul></div>
+    <p class="hi"><strong>Final Graduation Checklist:</strong> SHAPE framework kisi ko bhi samjha sako. 4 AI types classify kar sako. Prompt Registry ready ho. Multi-agent council build kar sako. Saari tools mein data training off kar di ho.</p>
+  </div></div>
+
+  <div class="bk"><div class="bh" onclick="tog(this)"><span class="bt t-ck">Checkpoint</span><span class="bn">Final Graduation Checklist</span><span class="bti">5 min</span><span class="btg">▼</span></div><div class="bc">
+    <ul class="cl">
+      <li>Explain the SHAPE framework from memory to anyone</li>
+      <li>Classify any task → right AI type → right tool + model in 15 seconds</li>
+      <li>Write a 7-layer context-engineered prompt from scratch in 3 minutes</li>
+      <li>Know deterministic vs non-deterministic — and never confuse them</li>
+      <li>Have 5+ production Skills/SOPs documented and tested</li>
+      <li>Built at least 3 agents (research, classification, multi-agent)</li>
+      <li>Executed a multi-model pipeline across 4+ different tools</li>
+      <li>Have a personal model routing playbook tested with YOUR data</li>
+      <li>Cost-optimized at least 1 workflow across model tiers</li>
+      <li>Have a working AI Operating System diagram for your business</li>
+      <li>Can explain why "product is not a moat" and what IS</li>
+      <li>Practice the "play with it" mindset — 1 hour daily minimum</li>
+    </ul>
+    <div class="ex en"><strong>Final word:</strong> "Don't do too much. Start writing your SOPs. Be hands-on with LLM aggregators. Pick up one problem statement. This is like a gym — it's an exercise, not a course you finish. The 15 days just removes your inertia. Then do this DAILY. Because only through playing and experimenting will you discover the life-changing possibilities." — Ansh Mehra, adapted</div>
+    <div class="ex hi"><strong>Aakhri baat:</strong> "Zyaada mat karo. SOPs likhna shuru karo. LLM aggregators pe hands-on kaam karo. Ek problem statement uthao. Ye gym jaisa hai — exercise hai, course nahi jo khatam ho jaye. 15 din bas aapki inertia hatate hain. Phir DAILY karo. Kyunki sirf khelne aur experiment karne se hi life-changing possibilities discover hongi." — Ansh Mehra, adapted</div>
+  </div></div>
+</section>
+
+<!-- AI MODEL MASTERY GUIDE -->
+<section class="ds" id="mastery">
+  <div class="dh"><div class="dn" style="color:var(--ac)">★</div><div class="dm"><h2>AI Model Mastery Guide</h2><div class="ti">Pro Orchestrator's Reference · Last Updated March 2026</div></div></div>
+  <p class="di en">The secret to orchestration is knowing exactly which brain to hire for which job. Use these model cards to route your tasks with 100% precision.</p>
+  <p class="di hi">Orchestration ka secret hai ye jaanna ki kaunse kaam ke liye kaunsa dimaag hire karna hai. In model cards ko use karke apne tasks 100% precision ke saath route karo.</p>
+
+  <!-- ChatGPT -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(16,163,127,.12);color:#10a37f">OpenAI</span><span class="bn">ChatGPT / GPT-5.x — The Versatile Executive</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">Complex data analysis, real-time code execution (Python), multi-modal creativity, and advanced reasoning (Thinking Mode). The best 'all-rounder'.</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for long-form creative writing where a 'human' soul is needed (use Claude). Avoid for extremely large document parsing where Gemini's context window wins.</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "Analyze this CSV of 5,000 sales records. Find the 3 most profitable customer segments and create a Python-based visualization showing their growth over the last 12 months."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Use 'Canvas' mode for iterative writing and coding projects where you need to edit specific lines without re-generating the whole response.</div>
+    </div>
+  </div>
+
+  <!-- Claude -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(204,120,50,.12);color:#cc7832">Anthropic</span><span class="bn">Claude / Sonnet / Opus — The Creative intellectual</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">Nuanced writing, complex XML-structured prompts, coding architecture, and 'Artifacts' (building functional apps). The most 'human-like' personality.</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for real-time web search depth (Perplexity is better) or math-heavy tasks that require running Python scripts (ChatGPT is better).</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "Here is my company's internal knowledge base. Write a 1,000-word executive summary for our annual report. Use XML tags to separate the 'Strategy', 'Risk', and 'Financial' sections."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Use 'Claude Projects' to store your departmental SOPs. This gives the model a permanent 'institutional memory' of how your business works.</div>
+    </div>
+  </div>
+
+  <!-- Gemini -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(66,133,244,.12);color:#4285f4">Google</span><span class="bn">Gemini / Deep Research — The Infinite Librarian</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">Exhaustive research (20+ searches), 2M+ token context window (reading entire books/codebases), and Google Workspace integration.</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for tasks where extreme brevity is needed; Gemini can be 'chatty'. Also, avoid for high-stakes code generation where Claude's logic is often cleaner.</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "I am uploading 50 competitor PDFs. Find every mention of their pricing tiers and build a comparative table. Highlight which brand offers the best value for mid-market clients."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Use 'Gemini Deep Research' for your monthly industry pulse checks. It does the work of a junior intern in 3 minutes.</div>
+    </div>
+  </div>
+
+  <!-- Perplexity -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(32,191,196,.12);color:#20bfc4">Perplexity</span><span class="bn">Perplexity / Computer — The Real-Time Agent</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">Finding 'Ground Truth' facts, real-time news, citing sources, and agentic tasks (like the Perplexity Computer sandbox).</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for creative 'vibe' writing or long-form reasoning. Perplexity is a 'search-first' model; use it to find the ingredients, use Claude to cook the meal.</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "Find the current market price of 14mm TMT steel bars in 5 different Indian cities today. List the sources and verify if there is a downward trend since last month."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Connect your 'Spaces' to specific topics. For example, a 'Sales Space' with your CRM connected makes lead research 10x faster.</div>
+    </div>
+  </div>
+
+  <!-- OpenClaw -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(0,200,150,.12);color:#00c896">OpenClaw</span><span class="bn">OpenClaw — The Autonomous Manager</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">End-to-end orchestration, multi-channel agents (WhatsApp/Slack/Email), and long-running autonomous workflows that require no human supervision.</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for simple 'one-off' questions. OpenClaw is built for complex, recurring systems, not a quick chat.</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "Monitor our inbound lead email. If a lead mentions 'Enterprise', search their company on Perplexity, find their LinkedIn POC, and draft a custom proposal in Claude. Notify me on Slack for final approval."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Use OpenClaw to 'chain' different models together. Use Gemini for the research step and Claude for the writing step automatically.</div>
+    </div>
+  </div>
+
+  <!-- Ollama -->
+  <div class="bk">
+    <div class="bh" onclick="tog(this)"><span class="bt t-fw" style="background:rgba(204,204,204,.12);color:#ccc">Local AI</span><span class="bn">Ollama / Llama 3 — The Private Vault</span><span class="btg">▼</span></div>
+    <div class="bc">
+      <h4>Best For</h4>
+      <p class="en">Privacy-first processing, zero-cost scaling (unlimited tokens), and offline analysis of sensitive company secrets.</p>
+      <h4>When NOT to Use</h4>
+      <p class="en">Avoid for tasks requiring the absolute highest intelligence (GPT-5/Claude Opus) or real-time web access (unless connected to a local search tool).</p>
+      <div class="ex en"><strong>Pro Prompt:</strong> "Analyze these internal payroll spreadsheets. Find discrepancies in overtime calculations without sending any data to external servers."</div>
+      <div class="tip en"><strong>Pro Tip:</strong> Run Ollama on a dedicated local server or high-end laptop to ensure your company data NEVER leaves your building.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>AI Orchestration Masterclass — 15 Days · 30 Hours · 62 Exercises · 8 Projects · 6+ AI Platforms</p>
+  <p style="margin-top:6px;color:var(--ac)">Tool-Agnostic. SHAPE Framework Powered. Market-Ready.</p>
+  <p style="margin-top:10px;font-size:11px">Built with expertise from 15+ years of AI orchestration + Ansh Mehra's SHAPE Framework.<br>The right tool for every task. The right human for every decision.</p>
+</footer>
+
+</div>
+
+<script>
+function tog(h){h.parentElement.classList.toggle('open')}
+function setLang(l){
+  document.body.classList.toggle('hin',l==='hi');
+  document.querySelectorAll('.lbtn').forEach(b=>b.classList.remove('on'));
+  event.target.classList.add('on');
+}
+function setTheme(t){
+  document.body.classList.toggle('light', t==='light');
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('on'));
+  if(t==='light') document.getElementById('lightBtn').classList.add('on');
+  else document.getElementById('darkBtn').classList.add('on');
+  localStorage.setItem('theme', t);
+}
+// Init theme
+const savedTheme = localStorage.getItem('theme') || 'dark';
+setTheme(savedTheme);
+
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('prog').style.width=(window.scrollY/h*100)+'%';
+});
+// Open first block of each day
+document.querySelectorAll('.ds').forEach(d=>{const f=d.querySelector('.bk');if(f)f.classList.add('open')});
+</script>
+</body>
+</html>
